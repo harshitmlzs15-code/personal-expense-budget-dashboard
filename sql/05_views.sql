@@ -50,3 +50,7 @@ SELECT f.txn_id, f.txn_date, f.description, f.amount, f.payment_mode
   FROM fact_expense f JOIN dim_category c ON c.category_id = f.category_id
  WHERE c.category_name = 'Uncategorised';
 
+CREATE OR REPLACE VIEW vw_month_end_transactions AS
+SELECT d.full_date, TO_CHAR(d.month_start, 'YYYY-MM') AS month_label, f.txn_id, f.description, f.signed_amount
+  FROM fact_expense f JOIN dim_date d ON d.date_key = f.date_key
+ WHERE d.is_month_end = 'Y';
