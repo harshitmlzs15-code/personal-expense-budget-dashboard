@@ -13,7 +13,7 @@ Source: Sheet1, Excel row 10, project number 9. The review covers the supplied 2
 | Month-end boundaries | Late-night and early-morning samples, February/March split | Python tests passed |
 | Oracle DDL, load, queries, views | sql/01 through sql/06, with sql/07 for the demo | Verified in oracle_verification.log; 22 tests passed |
 | Budget breach flagged by PL/SQL | pkg_budget, 22 validation cases and sql/00_verify.sql | Oracle verified all 33 expected alerts, including the December overall breach of ₹4,677.63 |
-| Power BI monthly spend, pie, trend, slicers and drill-down in a PBIX | powerbi/Expense_Dashboard.pbix | Verified embedded model, net-spend card, category pie, monthly line with Year/Quarter/Month/Day hierarchy, and category and month slicers. |
+| Power BI monthly spend, pie, trend, slicers and drill-down in a PBIX | powerbi/Expense_Dashboard.pbix | Final uploaded report verified structurally: category donut, calendar-day net-spend line, three KPI cards, two slicers and a budget-status table. The line has one time-axis field; the earlier month-to-day drill hierarchy is absent. |
 | Data-quality report and insights | docs/data_quality_report.md and docs/insights_summary.md | Rebuilt |
 | README | README.md | Updated |
 | GitHub repository | harshitmlzs15-code/personal-expense-budget-dashboard | Private repository created |
