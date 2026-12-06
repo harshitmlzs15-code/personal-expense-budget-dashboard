@@ -60,3 +60,9 @@ SELECT f.txn_date, f.description, c.category_name, f.amount AS refund_amount,
  WHERE f.txn_type = 'REFUND'
  ORDER BY f.txn_date;
 
+-- Q7. Uncategorised expenses (needs manual review) and how much money they hide
+SELECT f.txn_id, f.txn_date, f.description, f.amount
+  FROM fact_expense f JOIN dim_category c ON c.category_id = f.category_id
+ WHERE c.category_name = 'Uncategorised'
+ ORDER BY f.txn_date;
+
