@@ -60,3 +60,10 @@ CREATE TABLE budget (
   CONSTRAINT uq_budget_cat_month UNIQUE (category_id, month_start)
 );
 
+CREATE TABLE budget_overall (
+  month_start    DATE          CONSTRAINT pk_budget_overall PRIMARY KEY
+                               CONSTRAINT ck_bo_month CHECK (month_start = TRUNC(month_start, 'MM')),
+  budget_amount  NUMBER(12,2)  NOT NULL CONSTRAINT ck_bo_amt CHECK (budget_amount >= 0)
+);
+
+-- Output of the PL/SQL budget check (one row per breached / near-limit scope per month)
