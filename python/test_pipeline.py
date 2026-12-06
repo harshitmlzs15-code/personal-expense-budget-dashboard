@@ -82,3 +82,63 @@ def test_refund_type_inferred_from_negative_sign_when_type_blank():
 
 
 # ---------------------------------------------------------------- key test case: uncategorised
+def test_uncategorised_never_dropped_or_null(fact):
+    assert (fact.category_name != "").all() and fact.category_id.notna().all()
+    unc = fact[fact.category_name == "Uncategorised"]
+    assert len(unc) == 6 and (unc.category_source == "DEFAULT").all()
+
+
+def test_blank_category_resolved_by_rules_when_possible(fact, truth):
+    raw = pd.read_csv(gen.RAW_DIR / "expenses_raw.csv", dtype=str, keep_default_na=False)
+    blank = raw[raw.category.map(lambda x: cc.clean_text(x).lower() in cc.BLANK_TOKENS)].drop_duplicates("txn_id")
+    f = fact.set_index("txn_id").loc[blank.txn_id.drop_duplicates()]
+    assert set(f.category_source) <= {"RULE", "DEFAULT"}
+    assert (f.category_source == "RULE").sum() == 24 and (f.category_source == "DEFAULT").sum() == 6
+
+
+def test_category_spelling_variants_normalised(fact):
+    allowed = {n for _, n, _ in cc.CATEGORIES}
+    assert set(fact.category_name) <= allowed
+
+
+# ---------------------------------------------------------------- key test case: month-end boundaries
+def test_month_end_rows_stay_in_their_month(fact):
+    f = fact.copy()
+    f["d"] = pd.to_datetime(f.txn_date)
+    last_day_rows = f[f.d.dt.is_month_end]
+    assert len(last_day_rows) >= 24
+    assert set(last_day_rows.d.dt.month) == set(range(1, 13))
+    # 23:59 timestamped rows keep the same calendar day; 00:01 rows go to the 1st
+    raw = pd.read_csv(gen.RAW_DIR / "expenses_raw.csv", dtype=str, keep_default_na=False)
+    ts = raw[raw.txn_date.str.contains("23:59")].drop_duplicates("txn_id")
+    assert len(ts) == 12
+    got = fact.set_index("txn_id").loc[ts.txn_id, "txn_date"]
+    exp = ts.set_index("txn_id").txn_date.str[:10]
+    assert (got == exp).all()
+    midnight = raw[raw.txn_date.str.contains(" 00:01")].drop_duplicates("txn_id")
+    got2 = pd.to_datetime(fact.set_index("txn_id").loc[midnight.txn_id, "txn_date"])
+    assert (got2.dt.day == 1).all()
+
+
+def test_feb_28_not_leaked_into_march():
+    ms = pd.read_csv(P / "monthly_summary.csv").set_index("month")
+    gt = pd.read_csv(RAW / "ground_truth_monthly.csv").set_index("month")
+    assert ms.loc["2025-02", "net_spend"] == pytest.approx(gt.loc["2025-02", "expected_net_spend"])
+    assert ms.loc["2025-03", "net_spend"] == pytest.approx(gt.loc["2025-03", "expected_net_spend"])
+
+
+def test_parse_date_formats():
+    assert cc.parse_date("2025-01-31 23:59:00") == date(2025, 1, 31)
+    assert cc.parse_date("28-Feb-2025") == date(2025, 2, 28)
+    assert cc.parse_date("30/04/2025") == date(2025, 4, 30)
+    assert cc.parse_date("31/02/2025") is None and cc.parse_date("garbage") is None
+
+
+def test_parse_amount_formats():
+    assert cc.parse_amount("₹1,250.50") == 1250.50
+    assert cc.parse_amount("Rs. 99") == 99
+    assert cc.parse_amount("-310.00") == -310
+    assert cc.parse_amount("N/A") is None
+
+
+# ---------------------------------------------------------------- data quality handling
