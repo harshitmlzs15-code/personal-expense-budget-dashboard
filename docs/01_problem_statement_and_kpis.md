@@ -22,3 +22,19 @@ This project builds an end-to-end pipeline that (1) cleans and categorises raw e
 | Budget status | `BREACH` if net spend > budget; `WARNING` if >= 90% of budget; else `OK` |
 | Budgets | One monthly budget per category plus one overall monthly cap (₹26,000) |
 
+## 4. KPI definitions
+| # | KPI | Definition | Formula / source |
+|---|---|---|---|
+| 1 | Net Spend | Total spend after refunds | `SUM(signed_amount)` |
+| 2 | Gross Spend | Total expenses before refunds | `SUM(amount) WHERE txn_type='EXPENSE'` |
+| 3 | Refunds | Money returned | `SUM(amount) WHERE txn_type='REFUND'` |
+| 4 | Refund Rate | Share of gross spend refunded | Refunds / Gross Spend |
+| 5 | Monthly Net Spend | Net spend per calendar month (trend line) | grouped by `dim_date.month_start` |
+| 6 | MoM Change % | Change versus previous month | (This - Prev) / Prev |
+| 7 | Category Share % | Category net spend / total (pie chart) | `RATIO_TO_REPORT` |
+| 8 | Budget Used % | Net spend / budget | per category-month and overall |
+| 9 | Budget Breaches | Count of category-months or months with status BREACH | `budget_alert` table (PL/SQL) |
+| 10 | Uncategorised % | Spend that could not be categorised / net spend | data-quality KPI |
+| 11 | Avg Daily Spend | Net spend / days in period | |
+| 12 | Month-end Transactions | Transactions dated on the last day of a month | boundary-test KPI |
+
