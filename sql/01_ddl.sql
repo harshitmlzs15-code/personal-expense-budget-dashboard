@@ -67,3 +67,16 @@ CREATE TABLE budget_overall (
 );
 
 -- Output of the PL/SQL budget check (one row per breached / near-limit scope per month)
+CREATE TABLE budget_alert (
+  alert_id         NUMBER GENERATED ALWAYS AS IDENTITY CONSTRAINT pk_budget_alert PRIMARY KEY,
+  check_run_ts     TIMESTAMP     DEFAULT SYSTIMESTAMP NOT NULL,
+  month_start      DATE          NOT NULL,
+  scope            VARCHAR2(8)   NOT NULL CONSTRAINT ck_alert_scope CHECK (scope IN ('CATEGORY','OVERALL')),
+  category_id      NUMBER(3)     CONSTRAINT fk_alert_category REFERENCES dim_category (category_id),
+  budget_amount    NUMBER(12,2)  NOT NULL,
+  actual_spend     NUMBER(12,2)  NOT NULL,
+  overspend_amount NUMBER(12,2)  NOT NULL,      -- actual - budget (negative = headroom left)
+  pct_used         NUMBER(7,2),
+  status           VARCHAR2(7)   NOT NULL CONSTRAINT ck_alert_status CHECK (status IN ('WARNING','BREACH')),
+  CONSTRAINT ck_alert_scope_cat CHECK ((scope = 'OVERALL' AND category_id IS NULL) OR (scope = 'CATEGORY' AND category_id IS NOT NULL))
+);
