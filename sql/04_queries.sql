@@ -26,3 +26,11 @@ SELECT month_label, net_spend,
          GROUP BY d.month_start)
  ORDER BY month_label;
 
+-- Q3. Category share of total net spend (for the pie chart) - RATIO_TO_REPORT
+SELECT c.category_name,
+       SUM(f.signed_amount)                                             AS net_spend,
+       ROUND(RATIO_TO_REPORT(SUM(f.signed_amount)) OVER () * 100, 2)    AS pct_of_total
+  FROM fact_expense f JOIN dim_category c ON c.category_id = f.category_id
+ GROUP BY c.category_name
+ ORDER BY net_spend DESC;
+
