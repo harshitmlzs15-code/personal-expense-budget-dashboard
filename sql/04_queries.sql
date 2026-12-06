@@ -45,3 +45,11 @@ SELECT * FROM (
  WHERE rnk <= 3
  ORDER BY month_label, rnk;
 
+-- Q5. Five largest single expenses
+SELECT * FROM (
+  SELECT f.txn_date, f.description, c.category_name, f.amount
+    FROM fact_expense f JOIN dim_category c ON c.category_id = f.category_id
+   WHERE f.txn_type = 'EXPENSE'
+   ORDER BY f.amount DESC)
+ WHERE ROWNUM <= 5;
+
