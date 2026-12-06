@@ -1,0 +1,27 @@
+{
+  "raw_rows": 606,
+  "duplicate_rows_removed": 5,
+  "category_source_counts": {
+    "GIVEN": 566,
+    "RULE": 24,
+    "DEFAULT": 6
+  },
+  "category_given_but_variant": 87,
+  "rejected_by_reason": {
+    "duplicate_txn_id": 5,
+    "invalid_date": 2,
+    "invalid_amount": 1,
+    "outside_reporting_window": 1,
+    "zero_amount": 1
+  },
+  "clean_rows": 596,
+  "refund_rows": 6,
+  "uncategorised_rows": 6,
+  "rule_categorised_rows": 24,
+  "month_end_rows": 44,
+  "timestamp_rows_in_raw": 23,
+  "currency_symbol_amounts": 48,
+  "blank_category_rows_in_raw": 31,
+  "total_net_spend": 291758.53,
+  "alerts_expected": 33
+}
