@@ -33,3 +33,9 @@ SELECT b.month_start, TO_CHAR(b.month_start, 'YYYY-MM') AS month_label, c.catego
                           AND f.txn_date >= b.month_start AND f.txn_date < ADD_MONTHS(b.month_start, 1)
  GROUP BY b.month_start, c.category_id, c.category_name, b.budget_amount;
 
+CREATE OR REPLACE VIEW vw_budget_overall AS
+SELECT o.month_start, TO_CHAR(o.month_start, 'YYYY-MM') AS month_label, o.budget_amount,
+       NVL(m.net_spend, 0) AS actual_spend, o.budget_amount - NVL(m.net_spend, 0) AS headroom,
+       pkg_budget.budget_status(NVL(m.net_spend, 0), o.budget_amount) AS status
+  FROM budget_overall o LEFT JOIN vw_monthly_spend m ON m.month_start = o.month_start;
+
