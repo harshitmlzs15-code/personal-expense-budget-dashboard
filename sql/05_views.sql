@@ -39,3 +39,9 @@ SELECT o.month_start, TO_CHAR(o.month_start, 'YYYY-MM') AS month_label, o.budget
        pkg_budget.budget_status(NVL(m.net_spend, 0), o.budget_amount) AS status
   FROM budget_overall o LEFT JOIN vw_monthly_spend m ON m.month_start = o.month_start;
 
+CREATE OR REPLACE VIEW vw_budget_alert_detail AS
+SELECT a.alert_id, a.month_start, TO_CHAR(a.month_start, 'YYYY-MM') AS month_label, a.scope,
+       NVL(c.category_name, 'ALL') AS category_name, a.budget_amount, a.actual_spend,
+       a.overspend_amount, a.pct_used, a.status, a.check_run_ts
+  FROM budget_alert a LEFT JOIN dim_category c ON c.category_id = a.category_id;
+
