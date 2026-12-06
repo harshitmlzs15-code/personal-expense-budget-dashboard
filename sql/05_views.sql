@@ -11,3 +11,12 @@ SELECT f.expense_id, f.txn_id, f.txn_date, f.date_key, c.category_name, c.is_ess
        f.amount, f.txn_type, f.signed_amount, f.payment_mode, f.category_source
   FROM fact_expense f JOIN dim_category c ON c.category_id = f.category_id;
 
+CREATE OR REPLACE VIEW vw_monthly_spend AS
+SELECT TO_CHAR(d.month_start, 'YYYY-MM') AS month_label, d.month_start,
+       NVL(SUM(CASE WHEN f.txn_type = 'EXPENSE' THEN f.amount END), 0) AS gross_spend,
+       NVL(SUM(CASE WHEN f.txn_type = 'REFUND'  THEN f.amount END), 0) AS refunds,
+       NVL(SUM(f.signed_amount), 0)                                    AS net_spend,
+       COUNT(f.expense_id)                                             AS txn_count
+  FROM dim_date d LEFT JOIN fact_expense f ON f.date_key = d.date_key
+ GROUP BY d.month_start;
+
