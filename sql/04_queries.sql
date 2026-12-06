@@ -53,3 +53,10 @@ SELECT * FROM (
    ORDER BY f.amount DESC)
  WHERE ROWNUM <= 5;
 
+-- Q6. Refund entries and their effect on each month
+SELECT f.txn_date, f.description, c.category_name, f.amount AS refund_amount,
+       SUM(f.amount) OVER (PARTITION BY TRUNC(f.txn_date, 'MM')) AS refunds_in_month
+  FROM fact_expense f JOIN dim_category c ON c.category_id = f.category_id
+ WHERE f.txn_type = 'REFUND'
+ ORDER BY f.txn_date;
+
