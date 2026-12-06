@@ -1,0 +1,11 @@
+txn_id,txn_date,description,category,amount,reject_reason
+TXN90005,not a date,Garbled row,Health,250.00,invalid_date
+TXN90001,31/02/2025,Impossible date entry,Shopping,500.00,invalid_date
+TXN90002,2025-03-14,Amount missing entry,Food & Dining,N/A,invalid_amount
+TXN90003,2024-12-31,Last year's bill,Utilities,420.00,outside_reporting_window
+TXN90004,2025-05-09,Zero amount entry,Transport,0.00,zero_amount
+TXN00011,03-Jan-2025,Zomato order,Food & Dining,309.18,duplicate_txn_id
+TXN00056,2025-02-23,Zomato order,Food & Dining,394.58,duplicate_txn_id
+TXN00121,31/03/2025,Canteen lunch,Food & Dining,62.21,duplicate_txn_id
+TXN00201,18-Apr-2025,Ola auto,,41.22,duplicate_txn_id
+TXN00334,21-Jul-2025,Stationery and books,Education,159.41,duplicate_txn_id
