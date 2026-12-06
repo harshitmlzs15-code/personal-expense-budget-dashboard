@@ -1,0 +1,143 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "details",
+  "position": {
+    "x": 20,
+    "y": 215,
+    "z": 235,
+    "width": 1240,
+    "height": 480,
+    "tabOrder": 235
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Month starting"
+                }
+              },
+              "queryRef": "Expected alerts.Month starting",
+              "nativeQueryRef": "Month starting"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Scope"
+                }
+              },
+              "queryRef": "Expected alerts.Scope",
+              "nativeQueryRef": "Scope"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Category"
+                }
+              },
+              "queryRef": "Expected alerts.Category",
+              "nativeQueryRef": "Category"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Budget INR"
+                }
+              },
+              "queryRef": "Expected alerts.Budget INR",
+              "nativeQueryRef": "Budget INR"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Actual INR"
+                }
+              },
+              "queryRef": "Expected alerts.Actual INR",
+              "nativeQueryRef": "Actual INR"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Over budget INR"
+                }
+              },
+              "queryRef": "Expected alerts.Over budget INR",
+              "nativeQueryRef": "Over budget INR"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Expected alerts"
+                    }
+                  },
+                  "Property": "Status"
+                }
+              },
+              "queryRef": "Expected alerts.Status",
+              "nativeQueryRef": "Status"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Expected monthly exceptions'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
