@@ -66,3 +66,12 @@ SELECT f.txn_id, f.txn_date, f.description, f.amount
  WHERE c.category_name = 'Uncategorised'
  ORDER BY f.txn_date;
 
+-- Q8. Month-end boundary check: transactions on the last day of each month, with their month
+SELECT d.month_label, d.full_date, COUNT(*) AS txns, SUM(f.signed_amount) AS net_on_last_day
+  FROM fact_expense f
+  JOIN (SELECT date_key, full_date, TO_CHAR(month_start, 'YYYY-MM') AS month_label, is_month_end FROM dim_date) d
+    ON d.date_key = f.date_key
+ WHERE d.is_month_end = 'Y'
+ GROUP BY d.month_label, d.full_date
+ ORDER BY d.full_date;
+
