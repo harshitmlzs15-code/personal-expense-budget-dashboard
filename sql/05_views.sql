@@ -20,3 +20,16 @@ SELECT TO_CHAR(d.month_start, 'YYYY-MM') AS month_label, d.month_start,
   FROM dim_date d LEFT JOIN fact_expense f ON f.date_key = d.date_key
  GROUP BY d.month_start;
 
+CREATE OR REPLACE VIEW vw_category_month AS
+SELECT b.month_start, TO_CHAR(b.month_start, 'YYYY-MM') AS month_label, c.category_id, c.category_name,
+       b.budget_amount,
+       NVL(SUM(f.signed_amount), 0) AS actual_spend,
+       b.budget_amount - NVL(SUM(f.signed_amount), 0) AS headroom,
+       CASE WHEN b.budget_amount > 0 THEN ROUND(NVL(SUM(f.signed_amount), 0) / b.budget_amount * 100, 2) END AS pct_used,
+       pkg_budget.budget_status(NVL(SUM(f.signed_amount), 0), b.budget_amount) AS status
+  FROM budget b
+  JOIN dim_category c ON c.category_id = b.category_id
+  LEFT JOIN fact_expense f ON f.category_id = b.category_id
+                          AND f.txn_date >= b.month_start AND f.txn_date < ADD_MONTHS(b.month_start, 1)
+ GROUP BY b.month_start, c.category_id, c.category_name, b.budget_amount;
+
