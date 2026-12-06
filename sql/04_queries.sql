@@ -75,3 +75,9 @@ SELECT d.month_label, d.full_date, COUNT(*) AS txns, SUM(f.signed_amount) AS net
  GROUP BY d.month_label, d.full_date
  ORDER BY d.full_date;
 
+-- Q9. Weekday vs weekend spending and average daily spend
+SELECT d.is_weekend, COUNT(DISTINCT d.full_date) AS days_with_spend, SUM(f.signed_amount) AS net_spend,
+       ROUND(SUM(f.signed_amount) / COUNT(DISTINCT d.full_date), 2) AS avg_per_spending_day
+  FROM fact_expense f JOIN dim_date d ON d.date_key = f.date_key
+ GROUP BY d.is_weekend;
+
