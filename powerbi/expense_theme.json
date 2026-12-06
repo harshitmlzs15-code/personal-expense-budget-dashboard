@@ -1,0 +1,14 @@
+{
+  "name": "Expense Tracker",
+  "dataColors": ["#1F3A5F", "#2A9D8F", "#E9A23B", "#C0392B", "#6C8EAD", "#8E6C8A", "#5C946E", "#D96C75", "#4F6D7A", "#B08968", "#7F8C8D", "#A3B18A"],
+  "background": "#FFFFFF",
+  "foreground": "#1F3A5F",
+  "tableAccent": "#2A9D8F",
+  "good": "#2A9D8F",
+  "neutral": "#E9A23B",
+  "bad": "#C0392B",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1F3A5F" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#444444" }
+  }
+}
