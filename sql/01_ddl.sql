@@ -52,3 +52,11 @@ CREATE TABLE fact_expense (
 CREATE INDEX ix_fact_txn_date ON fact_expense (txn_date);
 CREATE INDEX ix_fact_category ON fact_expense (category_id);
 
+CREATE TABLE budget (
+  budget_id      NUMBER GENERATED ALWAYS AS IDENTITY CONSTRAINT pk_budget PRIMARY KEY,
+  category_id    NUMBER(3)     NOT NULL CONSTRAINT fk_budget_category REFERENCES dim_category (category_id),
+  month_start    DATE          NOT NULL CONSTRAINT ck_budget_month CHECK (month_start = TRUNC(month_start, 'MM')),
+  budget_amount  NUMBER(12,2)  NOT NULL CONSTRAINT ck_budget_amt CHECK (budget_amount >= 0),
+  CONSTRAINT uq_budget_cat_month UNIQUE (category_id, month_start)
+);
+
