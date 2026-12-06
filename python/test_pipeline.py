@@ -142,3 +142,21 @@ def test_parse_amount_formats():
 
 
 # ---------------------------------------------------------------- data quality handling
+def test_bad_rows_rejected_with_reasons():
+    rej = pd.read_csv(P / "rejected_rows.csv")
+    by = rej.reject_reason.value_counts().to_dict()
+    assert by == {"duplicate_txn_id": 5, "invalid_date": 2, "invalid_amount": 1,
+                  "outside_reporting_window": 1, "zero_amount": 1}
+
+
+def test_no_duplicate_transactions(fact):
+    assert fact.txn_id.is_unique
+
+
+def test_pipeline_is_idempotent():
+    before = (P / "fact_expense.csv").read_bytes()
+    cc.run()
+    assert (P / "fact_expense.csv").read_bytes() == before
+
+
+# ---------------------------------------------------------------- budget breach logic (Python mirror of PL/SQL)
