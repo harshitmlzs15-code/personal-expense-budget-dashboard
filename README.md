@@ -6,7 +6,7 @@ Python cleans and categorises 2025 sample expenses, an Oracle PL/SQL package che
 
 [Narrated demo](demo/project-9-walkthrough.mp4) · [Requirement audit](docs/project_9_audit.md) · [Power BI instructions](docs/powerbi_build_guide.md)
 
-**Verification status:** The included oracle_verification.log records all 22 Oracle tests passing. The final report [Expense_Dashboard.pbix](powerbi/Expense_Dashboard.pbix) includes an embedded model, net spend, refund and transaction cards, a category donut, a calendar-day spending trend, category and month slicers, and a budget-status table.
+**Verification status:** The included oracle_verification.log records all 22 Oracle tests passing. The final report [Expense_Dashboard.pbix](powerbi/Expense_Dashboard.pbix) includes an embedded model, net spend, refund and transaction cards, a category pie chart, a monthly spending trend with date drill-down, category and month slicers, and a budget-status table.
 
 ## Results
 
