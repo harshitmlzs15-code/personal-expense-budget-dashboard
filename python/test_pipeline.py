@@ -160,3 +160,38 @@ def test_pipeline_is_idempotent():
 
 
 # ---------------------------------------------------------------- budget breach logic (Python mirror of PL/SQL)
+@pytest.mark.parametrize("actual,budget,expected", [
+    (120, 100, "BREACH"), (100.01, 100, "BREACH"), (100, 100, "WARNING"), (90, 100, "WARNING"),
+    (89.99, 100, "OK"), (0, 100, "OK"), (-50, 100, "OK"), (10, 0, "OK"), (10, None, "OK")])
+def test_status_rule(actual, budget, expected):
+    assert cc.status_for(actual, budget) == expected
+
+
+def test_expected_alerts_contain_known_breaches():
+    a = pd.read_csv(P / "expected_budget_alerts.csv")
+    dec = a[(a.month_start == "2025-12-01") & (a.scope == "OVERALL")].iloc[0]
+    assert dec.status == "BREACH" and dec.actual_spend == pytest.approx(30677.63)
+    assert ((a.status == "BREACH") & (a.scope == "CATEGORY")).sum() >= 10
+    assert (a[a.status == "BREACH"].overspend_amount > 0).all()
+    assert (a[a.status == "WARNING"].overspend_amount <= 0).all()
+
+
+def test_budget_alerts_agree_with_independent_ground_truth():
+    gt = pd.read_csv(RAW / "ground_truth_category.csv")
+    exp = pd.read_csv(P / "expected_budget_alerts.csv")
+    expected = {}
+    def add(month, scope, name, actual, budget):
+        # Enumerate every scope from ground truth to catch missing and extra alerts.
+        state = "BREACH" if actual > budget else "WARNING" if actual >= 0.90 * budget else "OK"
+        if state != "OK":
+            expected[(month + "-01", scope, name)] = (round(actual, 2), budget, state)
+    for row in gt.itertuples():
+        add(row.month, "CATEGORY", row.category, row.expected_net_spend, cc.MONTHLY_BUDGET[row.category])
+    for row in pd.read_csv(RAW / "ground_truth_monthly.csv").itertuples():
+        add(row.month, "OVERALL", "ALL", row.expected_net_spend, cc.OVERALL_MONTHLY_BUDGET)
+    got = {(r.month_start, r.scope, r.category_name): (r.actual_spend, r.budget_amount, r.status)
+           for r in exp.itertuples()}
+    assert len(got) == len(exp) and got == expected
+
+
+# ---------------------------------------------------------------- dashboard data requirements
