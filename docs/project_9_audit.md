@@ -16,7 +16,7 @@ Source: Sheet1, Excel row 10, project number 9. The review covers the supplied 2
 | Power BI monthly spend, pie, trend, slicers and drill-down in a PBIX | powerbi/Expense_Dashboard.pbix | Final uploaded report verified structurally: category donut, calendar-day net-spend line, three KPI cards, two slicers and a budget-status table. The line has one time-axis field; the earlier month-to-day drill hierarchy is absent. |
 | Data-quality report and insights | docs/data_quality_report.md and docs/insights_summary.md | Rebuilt |
 | README | README.md | Updated |
-| GitHub repository | harshitmlzs15-code/personal-expense-budget-dashboard | Private repository created |
+| GitHub repository | harshitmlzs15-code/personal-expense-budget-dashboard | Public repository verified |
 | Demo video | demo/project-9-walkthrough.mp4 | Narrated browser walkthrough and monthly reconciliation |
 
 ## Corrections
