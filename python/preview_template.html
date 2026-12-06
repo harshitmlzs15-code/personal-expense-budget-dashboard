@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Personal expense tracker</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3ec;color:#19342f;margin:0;font:16px system-ui,sans-serif}main{max-width:1350px;margin:auto;padding:25px 4%}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b8c8bf;padding-bottom:16px}small,label,th{font-size:12px;letter-spacing:.055em}h1{font:42px Georgia,serif;margin:4px 0}select{padding:9px;background:white;border:1px solid #a5b7b0;border-radius:4px;color:#19342f;margin:4px}label{display:inline-grid}section{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}article{background:#fffefa;border-radius:6px;border:1px solid #d9dfd5;padding:16px}strong{display:block;font-size:29px;margin:3px 0}.charts{grid-template-columns:1.45fr 1fr}h2{font:23px Georgia,serif;margin:0 0 8px}.piegrid{display:flex;align-items:center;gap:15px}.pie{width:40%;aspect-ratio:1;border-radius:50%}.legend{flex:1}.legend div{font-size:11px;line-height:1.5}.key{display:inline-block;height:8px;width:8px;margin-right:6px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:6px;border-bottom:1px solid #e4e9df}svg{width:100%;min-height:155px}footer{margin-top:12px;font-size:12px}button{font:inherit;background:transparent;color:#195e52;border:0;text-decoration:underline;cursor:pointer}@media(max-width:760px){header{display:block}.charts{grid-template-columns:1fr}strong{font-size:18px}main{padding:12px}section{gap:6px}article{padding:10px}}
+</style><main><header><div><small>PROJECT 9 · CALENDAR YEAR 2025</small><h1>Personal expense tracker</h1></div><div><label>Month<select id="month"><option value="">Full year</option></select></label><label>Category<select id="category"><option value="">All categories</option></select></label></div></header>
+<section><article>Net spend<strong id="net"></strong>After refunds</article><article>Refunds<strong id="refund"></strong>Returned to the account</article><article>Transactions<strong id="count"></strong>Cleaned records</article></section><section class="charts"><article><h2 id="trendTitle"></h2><div id="trend"></div><small id="hint"></small></article><article><h2>Category share of net spend</h2><div class="piegrid"><div class="pie" id="pie"></div><div class="legend" id="legend"></div></div></article></section>
+<article><h2 id="detailTitle"></h2><div id="detail"></div></article><footer>Browser preview · INR · Self-generated expense records · Budget exceptions use the Python reference calculation.</footer></main>
+<script>
+const data=__PROJECT_DATA__;
+const el=id=>document.getElementById(id);
+const money=v=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(v);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const colors=['#155c50','#d88745','#476e99','#ad5578','#70a98f','#8979a8','#d1a848','#75888d','#8f6c54','#789d49','#c77e76','#5d7290'];
+const months=[...new Set(data.facts.map(r=>r.txn_date.slice(0,7)))].sort();
+for(const m of months)el('month').add(new Option(m,m));
+for(const c of [...new Set(data.facts.map(r=>r.category_name))].sort())el('category').add(new Option(c,c));
+function table(head,rows){return '<table><thead><tr>'+head.map(v=>'<th>'+esc(v)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function render(){
+ const month=el('month').value, category=el('category').value;
+ const rows=data.facts.filter(r=>(!month||r.txn_date.startsWith(month))&&(!category||r.category_name===category));
+ const sum=(rs,key)=>rs.reduce((a,r)=>a+Math.round(100*Number(r[key])),0)/100;
+ const net=sum(rows,'signed_amount');el('net').textContent=money(net);el('count').textContent=rows.length;el('refund').textContent=money(sum(rows.filter(r=>r.txn_type==='REFUND'),'amount'));
+ const groups=month?Array.from({length:new Date(+month.slice(0,4),+month.slice(5),0).getDate()},(_,i)=>month+'-'+String(i+1).padStart(2,'0')):months;
+ const values=groups.map(key=>sum(rows.filter(r=>r.txn_date.startsWith(key)),'signed_amount'));
+ const hi=Math.max(1,...values),lo=Math.min(0,...values);
+ const x=i=>65+i*504/(groups.length-1), y=v=>153-(v-lo)*126/(hi-lo);
+ const labels=groups.map((g,i)=>!month||i%5===0?'<text x="'+x(i)+'" y="176" text-anchor="middle">'+g.slice(-2)+'</text>':'').join('');
+ const grid=[0,.5,1].map(k=>{const v=lo+(hi-lo)*k;return '<path stroke="#dce3dd" d="M60 '+y(v)+'H575"/><text x="55" y="'+(y(v)+4)+'" text-anchor="end">'+Math.round(v).toLocaleString('en-IN')+'</text>'}).join('');
+ el('trend').innerHTML='<svg viewBox="0 0 592 186" style="font:12px system-ui;fill:#405b52">'+grid+'<polyline fill="none" stroke="#146451" stroke-width="3" points="'+values.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>'+values.map((v,i)=>'<circle data-i="'+i+'" cx="'+x(i)+'" cy="'+y(v)+'" r="5" fill="#136250"><title>'+groups[i]+' · '+money(v)+'</title></circle>').join('')+labels+'</svg>';
+ el('trendTitle').textContent=month?'Daily net spend · '+month:'Monthly net spend';el('hint').textContent=month?'Calendar day · INR':'Select a point to drill into its daily spending.';
+ if(!month)el('trend').querySelectorAll('circle').forEach(c=>c.onclick=()=>{el('month').value=months[+c.dataset.i];render()});
+ const cats=[...new Set(rows.map(r=>r.category_name))].map(c=>[c,sum(rows.filter(r=>r.category_name===c),'signed_amount')]).sort((a,b)=>b[1]-a[1]);
+ let start=0;const valid=cats.length&&net>0&&cats.every(r=>r[1]>=0);el('pie').style.background=valid?'conic-gradient('+cats.map(([c,v],i)=>{const prev=start;start+=v/net*100;return colors[i]+' '+prev+'% '+start+'%'}).join(',')+')':'#d9dfd5';
+ el('legend').innerHTML=cats.map(([c,v],i)=>'<div><span class="key" style="background:'+colors[i]+'"></span>'+esc(c)+' · '+(valid?(v/net*100).toFixed(1)+'%':money(v))+'</div>').join('');
+ if(category){el('detailTitle').textContent=category+' transactions';el('detail').innerHTML=table(['Date','Description','Type','Net amount'],rows.map(r=>[r.txn_date,r.description,r.txn_type,money(r.signed_amount)]))}
+ else {const alerts=data.alerts.filter(r=>month?r.month_start.startsWith(month):r.scope==='OVERALL'&&r.status==='BREACH');el('detailTitle').textContent=month?'Budget exceptions · '+month:'Months above the overall budget';el('detail').innerHTML=table(['Month','Budget scope','Net spend','Budget','Status'],alerts.map(r=>[r.month_start.slice(0,7),r.scope==='OVERALL'?'Overall':r.category_name,money(r.actual_spend),money(r.budget_amount),r.status]))}
+}
+el('month').onchange=render;el('category').onchange=render;render();
+</script></html>
