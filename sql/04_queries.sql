@@ -98,3 +98,8 @@ SELECT TO_CHAR(b.month_start, 'YYYY-MM') AS month_label, c.category_name, b.budg
  GROUP BY b.month_start, c.category_name, b.budget_amount
  ORDER BY b.month_start, c.category_name;
 
+-- Q12. Budget alerts raised by the PL/SQL check (run 07_run_demo.sql first)
+SELECT TO_CHAR(a.month_start, 'YYYY-MM') AS month_label, a.scope, NVL(c.category_name, 'ALL') AS category,
+       a.budget_amount, a.actual_spend, a.overspend_amount, a.pct_used, a.status
+  FROM budget_alert a LEFT JOIN dim_category c ON c.category_id = a.category_id
+ ORDER BY a.month_start, a.scope DESC, c.category_name;
