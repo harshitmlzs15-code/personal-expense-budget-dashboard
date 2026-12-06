@@ -195,3 +195,41 @@ def test_budget_alerts_agree_with_independent_ground_truth():
 
 
 # ---------------------------------------------------------------- dashboard data requirements
+def test_dashboard_inputs_exist():
+    pie = pd.read_csv(P / "category_month_summary.csv").groupby("category_name").net_spend.sum()
+    assert (pie > 0).all() and len(pie) >= 10                      # category pie
+    ms = pd.read_csv(P / "monthly_summary.csv")
+    assert len(ms) == 12                                           # trend line
+    assert len(pd.read_csv(P / "dim_date.csv")) == 365
+
+
+# ---------------------------------------------------------------- SQL script consistency
+def test_sql_threshold_matches_python():
+    txt = (SQL / "03_plsql_budget_check.sql").read_text()
+    val = float(re.search(r"c_warning_threshold\s+CONSTANT\s+NUMBER\s*:=\s*([0-9.]+)", txt).group(1))
+    assert val == cc.WARNING_THRESHOLD
+
+
+def test_sql_load_script_row_counts(fact):
+    txt = (SQL / "02_load_data.sql").read_text(encoding="utf-8")
+    assert txt.count("INSERT INTO fact_expense") == len(fact)
+    assert txt.count("INSERT INTO budget (") == 12 * 12
+    assert txt.count("INSERT INTO budget_overall") == 12
+    assert txt.count("INSERT INTO dim_category") == 12
+
+
+def test_sql_validation_script_contains_expected_numbers():
+    txt = (SQL / "06_validation_tests.sql").read_text(encoding="utf-8")
+    assert txt.count("INSERT INTO test_exp_monthly") == 12
+    assert "30677.63" in txt
+    exp = pd.read_csv(P / "expected_budget_alerts.csv")
+    assert txt.count("INSERT INTO test_exp_alert") == len(exp)
+
+
+def test_sqlite_mirror_of_category_pie_query(fact):
+    con = sqlite3.connect(":memory:")
+    fact.to_sql("fact_expense", con, index=False)
+    got = pd.read_sql_query("SELECT category_name, ROUND(SUM(signed_amount),2) s FROM fact_expense GROUP BY category_name", con)
+    gt = pd.read_csv(RAW / "ground_truth_category.csv").groupby("category").expected_net_spend.sum().round(2)
+    for r in got.itertuples():
+        assert r.s == pytest.approx(gt[r.category_name])
