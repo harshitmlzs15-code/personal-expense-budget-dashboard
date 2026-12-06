@@ -41,5 +41,4 @@ Refunds have a positive magnitude and a negative signed amount. The reporting wi
 [Problem and KPIs](docs/01_problem_statement_and_kpis.md) · [Schema diagram](docs/er_star_schema.png) · [Data quality](docs/data_quality_report.md) · [Test cases](docs/test_cases.md)
 
 ## GitHub repository
-
-[Open the private Project 9 repository](https://github.com/harshitmlzs15-code/personal-expense-budget-dashboard). Give your examiner access before sharing the URL.
+https://github.com/harshitmlzs15-code/personal-expense-budget-dashboard
