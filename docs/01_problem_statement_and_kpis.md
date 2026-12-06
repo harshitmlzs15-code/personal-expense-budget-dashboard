@@ -38,3 +38,12 @@ This project builds an end-to-end pipeline that (1) cleans and categorises raw e
 | 11 | Avg Daily Spend | Net spend / days in period | |
 | 12 | Month-end Transactions | Transactions dated on the last day of a month | boundary-test KPI |
 
+## 4b. Acceptance criteria and where they are met
+| Criterion (project sheet) | Evidence |
+|---|---|
+| Monthly totals match source | `docs/reconciliation_report.md` (12/12 months, 0.00 difference), pytest `test_monthly_totals_match_source_exactly`, Oracle test T1 |
+| Budget breach flagged by PL/SQL | `sql/03_plsql_budget_check.sql` (`pkg_budget`), output table `budget_alert`, Oracle tests T13-T22 |
+| Category pie and trend line in dashboard | Final report: `powerbi/Expense_Dashboard.pbix`. Chart inputs in `category_month_summary.csv`, `monthly_summary.csv` |
+
+## 4c. Key test cases and where they are covered
+See `docs/test_cases.md` (uncategorised expense, refund entries, month-end boundary dates, plus data-quality cases).
