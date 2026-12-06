@@ -1,0 +1,607 @@
+txn_id,txn_date,description,category,amount,txn_type,payment_mode
+TXN00051,25-Feb-2025,Dominos pizza,Food & Dining,505.48,EXPENSE,UPI
+TXN00184,19/04/2025,Metro recharge,Transport,303.20,EXPENSE,Cash
+TXN00295,2025-06-17,Uber ride,,209.50,expense,UPI
+TXN00431,2025-09-23,Ola auto,Transport,92.53,expense,Cash
+TXN00197,11/04/2025,Bus ticket home,Travel,262.91,expense,Card
+TXN00110,24/03/2025,Dominos pizza,FOOD & DINING,304.09,expense,UPI
+TXN00386,03/08/2025,Pharmacy medicines,Health,356.06,Expense,UPI
+TXN90005,not a date,Garbled row,Health,250.00,Expense,UPI
+TXN00284,16-Jun-2025,Uber ride,Transport,316.64,EXPENSE,Card
+TXN00111,26/03/2025,Swiggy order,Food & Dining,419.45,Expense,Cash
+TXN00061,07/02/2025,Cafe coffee,Food & Dining,106.04,Expense,Cash
+TXN00478,2025-10-05,Bowling night,entertainment,287.38,EXPENSE,UPI
+TXN00342,2025-07-31,Payment ref 88231,NA,₹155.00,expense,UPI
+TXN00579,2025-12-25,Myntra clothes,Shopping,745.25,Expense,NetBanking
+TXN00031,21-Jan-2025,Ola auto,Travel - local,59.20,Expense,Cash
+TXN00109,25-Mar-2025,Canteen lunch,Food & Dining,104.79,expense,Cash
+TXN00517,17/11/2025,BigBasket groceries,Groceries,520.17,Expense,Card
+TXN00169,2025-04-27,Swiggy order,Food & Dining,309.56,Expense,UPI
+TXN00260,25-Jun-2025,Cafe coffee,food,98.77,Expense,Card
+TXN00038,10-Jan-2025,Bowling night,Entertainment,452.50,EXPENSE,NetBanking
+TXN00349,25-Aug-2025,Canteen lunch,Food & Dining,71.80,Expense,NetBanking
+TXN00045,03/01/2025,Swiggy order,NA,394.21,expense,UPI
+TXN00148,31-Mar-2025,Month-end Uber ride,Transport,233.52,expense,NetBanking
+TXN00354,11-Aug-2025,Dominos pizza,Food & Dining,255.52,expense,Card
+TXN00152,2025-03-29,UPI transfer to friend,,546.19,expense,Cash
+TXN00393,15/08/2025,IRCTC train ticket,,672.77,expense,UPI
+TXN00367,24/08/2025,Dominos pizza,Food & Dining,552.92,Expense,Cash
+TXN00254,01/06/2025,Hostel PG rent,rent,7500.00,EXPENSE,UPI
+TXN00056,2025-02-23,Zomato order,Food & Dining,394.58,expense,UPI
+TXN00524,2025-11-06,Petrol,Transport,469.60,Expense,Cash
+TXN00466,02/10/2025,Cafe coffee,Food & Dining,157.40,EXPENSE,Card
+TXN00508,15-Nov-2025,Canteen lunch,Food & Dining,63.39,EXPENSE,Card
+TXN00452,26-Oct-2025,Dominos pizza,Food & Dining,565.93,expense,Cash
+TXN00020,20-Jan-2025,Zomato order,Food & Dining,395.89,expense,NetBanking
+TXN00162,07-Apr-2025,Zomato order,Food & Dining,463.18,EXPENSE,Cash
+TXN00357,17/08/2025,Canteen lunch,FOOD & DINING,107.49,EXPENSE,Cash
+TXN00002,05-Jan-2025,Mobile recharge Jio,Utilities,299.00,expense,UPI
+TXN00514,13/11/2025,Canteen lunch,Food & Dining,Rs. 135.96,expense,UPI
+TXN00255,05/06/2025,Mobile recharge Jio,Utilities,299.00,EXPENSE,UPI
+TXN00174,2025-04-11,Cafe coffee,food,147.38,Expense,Cash
+TXN00210,12/05/2025,Canteen lunch,Food & Dining,116.23,Expense,Card
+TXN00451,13/10/2025,Dominos pizza,Food & Dining,303.99,expense,UPI
+TXN00151,27/03/2025,Myntra clothes,NA,2041.65,Expense,Cash
+TXN00532,2025-11-05,Coding platform subscription,Education,₹605.97,Expense,UPI
+TXN00549,24/12/2025,Dominos pizza,Food & Dining,565.70,EXPENSE,Card
+TXN00182,20/04/2025,Ola auto,Transport,112.87,expense,UPI
+TXN00311,2025-07-20,Swiggy order,Food and Dining,416.62,Expense,UPI
+TXN00316,24/07/2025,Canteen lunch,Food & Dining,93.24,Expense,UPI
+TXN00271,2025-06-30,Canteen lunch,Food & Dining,123.02,expense,Card
+TXN00299,18/07/2025,Spotify premium,Subscriptions,119.00,Expense,UPI
+TXN00445,2025-09-07,Cash withdrawal,,668.60,Expense,Cash
+TXN00582,05/12/2025,Doctor consultation,Health,542.50,EXPENSE,NetBanking
+TXN00363,03-Aug-2025,Swiggy order,Food & Dining,200.38,EXPENSE,NetBanking
+TXN00175,25/04/2025,Canteen lunch,Food & Dining,136.10,Expense,Cash
+TXN00413,11-Sep-2025,Swiggy order,Food & Dining,409.32,Expense,UPI
+TXN00171,2025-04-19,Dominos pizza, Food & Dining ,482.05,expense,UPI
+TXN00564,2025-12-14,Fruits and vegetables,Groceries,149.65,EXPENSE,UPI
+TXN00278,11-Jun-2025,Uber ride,Transport,305.96,EXPENSE,Cash
+TXN00011,03-Jan-2025,Zomato order,Food & Dining,309.18,EXPENSE,Card
+TXN00571,10/12/2025,Petrol,Transport,361.01,Expense,UPI
+TXN00416,08/09/2025,Swiggy order, Food & Dining ,192.90,EXPENSE,Card
+TXN00209,2025-05-17,Dominos pizza, Food & Dining ,370.32,Expense,NetBanking
+TXN00344,05/08/2025,Mobile recharge Jio,Utilities,299.00,expense,UPI
+TXN00297,05/07/2025,Mobile recharge Jio,Utilities,299.00,EXPENSE,UPI
+TXN00077,17/02/2025,Petrol,TRANSPORT,475.82,EXPENSE,NetBanking
+TXN00131,18-Mar-2025,Metro recharge,Transport,138.19,EXPENSE,Cash
+TXN00552,21-Dec-2025,Canteen lunch,Food & Dining,76.86,expense,NetBanking
+TXN00446,01-Oct-2025,Hostel PG rent,Rent & Housing,7500.00,EXPENSE,UPI
+TXN00205,2025-05-12,Netflix subscription,subscription,₹199.00,expense,UPI
+TXN00220,2025-05-16,Canteen lunch,Food & Dining,98.30,expense,Card
+TXN00187,2025-04-26,Uber ride,TRANSPORT,375.31,expense,UPI
+TXN00239,15-May-2025,Metro recharge,Transport,₹137.31,Expense,Card
+TXN00275,2025-06-25,Fruits and vegetables,Groceries,₹208.69,EXPENSE,Cash
+TXN00355,05/08/2025,Zomato order,Food & Dining,432.18,Expense,NetBanking
+TXN00055,08/02/2025,Dominos pizza,Food & Dining,455.95,expense,UPI
+TXN00059,2025-02-18,Swiggy order,food,202.34,EXPENSE,NetBanking
+TXN00323,2025-07-03,Metro recharge,Transport,337.20,expense,UPI
+TXN00074,23/02/2025,Fruits and vegetables,Groceries,197.33,Expense,UPI
+TXN00456,12/10/2025,Swiggy order,Food & Dining,377.06,EXPENSE,NetBanking
+TXN00251,2025-05-14,Amazon purchase,NA,999.95,EXPENSE,UPI
+TXN00141,2025-03-28,Flipkart order,Shopping,1594.86,expense,Cash
+TXN00421,11/09/2025,Fruits and vegetables,Groceries,130.19,expense,UPI
+TXN00280,2025-06-02,Petrol,Transport,237.87,expense,NetBanking
+TXN00519,24/11/2025,BigBasket groceries,Groceries,411.63,Expense,NetBanking
+TXN00155,12/04/2025,Netflix subscription,SUBSCRIPTIONS,199.00,EXPENSE,UPI
+TXN00032,13-Jan-2025,Uber ride,Transport,₹200.67,expense,Cash
+TXN00085,11-Feb-2025,Petrol,Transport,478.71,EXPENSE,UPI
+TXN00591,2025-02-24,Amazon refund - returned item,Shopping,899.00,REFUND,UPI
+TXN00548,31/12/2025,Dominos pizza,Food & Dining,453.23,Expense,UPI
+TXN00376,28-Aug-2025,Petrol,Transport,474.75,Expense,UPI
+TXN00589,19/12/2025,Myntra clothes,   ,1023.05,Expense,UPI
+TXN00069,2025-02-03,Zomato order,Food & Dining,494.96,expense,UPI
+TXN00030,03-Jan-2025,Petrol,Travel - local,426.73,expense,UPI
+TXN00296,01/07/2025,Hostel PG rent,Rent & Housing,7500.00,EXPENSE,UPI
+TXN00115,28/03/2025,Cafe coffee,Food & Dining,96.58,expense,Cash
+TXN00133,13-Mar-2025,Metro recharge,Transport,264.38,EXPENSE,UPI
+TXN00067,26/02/2025,Cafe coffee,Food & Dining,236.43,EXPENSE,NetBanking
+TXN00157,2025-04-15,Canteen lunch,Food & Dining,66.20,expense,Card
+TXN00101,05/03/2025,Mobile recharge Jio,Utilities,299.00,Expense,UPI
+TXN00039,2025-01-07,Flipkart order,Shopping,517.47,EXPENSE,UPI
+TXN00330,2025-07-02,Amazon purchase,SHOPPING ,2287.15,Expense,Card
+TXN00132,22/03/2025,Petrol,Transport,424.44,expense,UPI
+TXN00533,2025-11-30 23:59:00,Late night Swiggy order,Food & Dining,216.44,expense,Cash
+TXN00403,17/09/2025,Swiggy order,food,338.79,EXPENSE,Card
+TXN00206,2025-05-18,Spotify premium,Subscriptions,119.00,expense,UPI
+TXN00079,03-Feb-2025,Ola auto,Transport,111.40,expense,UPI
+TXN00588,31/12/2025,Month-end Uber ride,Transport,166.25,EXPENSE,UPI
+TXN00487,2025-10-31,Month-end Uber ride,Travel - local,254.30,EXPENSE,Card
+TXN00417,06-Sep-2025,Swiggy order, Food & Dining ,352.77,expense,UPI
+TXN00545,09-Dec-2025,Zomato order,Food & Dining,246.74,Expense,NetBanking
+TXN00305,28-Jul-2025,Cafe coffee,FOOD & DINING,141.36,Expense,Cash
+TXN00106,05/03/2025,Dominos pizza,Food & Dining,400.43,Expense,UPI
+TXN00397,2025-09-18,Spotify premium,Subscriptions,119.00,Expense,UPI
+TXN00121,31/03/2025,Canteen lunch,Food & Dining,62.21,Expense,Card
+TXN00380,25-Aug-2025,Uber ride,Transport,170.78,expense,UPI
+TXN00072,2025-02-09,Local kirana store,Groceries,Rs. 330.16,expense,Cash
+TXN00337,2025-07-31 23:59:00,Late night Swiggy order,Food & Dining,311.17,EXPENSE,UPI
+TXN00540,05/12/2025,Mobile recharge Jio,Utilities,299.00,Expense,UPI
+TXN00377,20/08/2025,Metro recharge,Transport,193.73,expense,UPI
+TXN00566,25/12/2025,BigBasket groceries,Groceries,395.61,Expense,NetBanking
+TXN00222,27/05/2025,Zomato order,Food & Dining,202.22,Expense,Cash
+TXN00454,20/10/2025,Cafe coffee,Food & Dining,138.44,EXPENSE,Cash
+TXN00372,03/08/2025,BigBasket groceries,Groceries,799.06,EXPENSE,UPI
+TXN00114,2025-03-06,Canteen lunch, Food & Dining ,122.99,expense,UPI
+TXN00573,12-Dec-2025,Petrol,Transport,213.57,EXPENSE,UPI
+TXN00348,07-Aug-2025,Dominos pizza,Food & Dining,534.57,expense,UPI
+TXN00496,13-Nov-2025,Dominos pizza, Food & Dining ,596.19,expense,NetBanking
+TXN00460,21-Oct-2025,Zomato order,Food & Dining,343.40,EXPENSE,Card
+TXN00474,2025-10-04,Petrol,TRANSPORT,₹432.85,expense,UPI
+TXN00019,12-Jan-2025,Swiggy order,Food & Dining,273.69,EXPENSE,Card
+TXN00429,2025-09-15,Uber ride,transport,120.02,expense,Card
+TXN00262,2025-06-04,Cafe coffee,Food & Dining,94.91,Expense,NetBanking
+TXN00594,11-Jul-2025,IRCTC cancellation refund,Travel,₹-640.00,Refund,NetBanking
+TXN00066,08-Feb-2025,Cafe coffee,Food & Dining,238.66,expense,UPI
+TXN00218,10-May-2025,Dominos pizza,Food & Dining,494.10,Expense,UPI
+TXN00509,14-Nov-2025,Dominos pizza,Food & Dining,346.09,EXPENSE,UPI
+TXN00338,31/07/2025,Month-end Uber ride,Transport,271.09,Expense,UPI
+TXN00298,12-Jul-2025,Netflix subscription,Subscriptions,199.00,EXPENSE,UPI
+TXN00406,19/09/2025,Canteen lunch,Food & Dining,94.34,expense,Cash
+TXN00513,2025-11-05,Zomato order,Food & Dining,202.86,EXPENSE,Card
+TXN00226,2025-05-20,Dominos pizza,Food & Dining,526.76,EXPENSE,UPI
+TXN00320,24-Jul-2025,Metro recharge,Transport,Rs. 361.12,Expense,UPI
+TXN00052,13-Feb-2025,Canteen lunch,Food & Dining,139.61,expense,Card
+TXN00595,30/09/2025,Swiggy refund - late delivery,Food & Dining,-220.00,refund,NetBanking
+TXN00399,20/09/2025,Cafe coffee,Food & Dining,99.31,EXPENSE,UPI
+TXN90004,2025-05-09,Zero amount entry,Transport,0.00,Expense,Cash
+TXN00572,05/12/2025,Petrol,Transport,₹464.74,EXPENSE,Card
+TXN00428,2025-09-20,Metro recharge,Transport,242.69,EXPENSE,UPI
+TXN00394,2025-09-01,Hostel PG rent,Rent & Housing,7500.00,expense,UPI
+TXN00025,07-Jan-2025,Canteen lunch,Food & Dining,112.44,expense,Cash
+TXN00302,22/07/2025,Canteen lunch,Food & Dining,103.73,Expense,UPI
+TXN00215,27/05/2025,Zomato order,Food & Dining,246.00,Expense,UPI
+TXN00105,02/03/2025,Dominos pizza,Food & Dining,542.11,Expense,NetBanking
+TXN00173,09-Apr-2025,Zomato order,Food & Dining,308.90,EXPENSE,UPI
+TXN00073,14-Feb-2025,Local kirana store,Groceries,268.08,Expense,NetBanking
+TXN00219,2025-05-04,Cafe coffee,Food & Dining,238.36,EXPENSE,NetBanking
+TXN00592,2025-04-07,Zomato refund - wrong order,Food & Dining,-310.00,,NetBanking
+TXN00425,27/09/2025,Metro recharge,Transport,186.12,EXPENSE,UPI
+TXN00201,18-Apr-2025,Ola auto,,41.22,expense,UPI
+TXN00567,16-Dec-2025,Local kirana store,grocery,317.35,expense,Cash
+TXN00100,2025-03-01,Hostel PG rent,Rent & Housing,7500.00,Expense,UPI
+TXN00368,2025-08-29,Local kirana store,Groceries,141.69,Expense,Card
+TXN00580,13-Dec-2025,Flipkart order,Shopping,1125.14,Expense,UPI
+TXN00190,2025-04-27,Steam game purchase,Fun,543.14,expense,Cash
+TXN00258,15/06/2025,Dominos pizza,Food & Dining,394.64,expense,UPI
+TXN00543,06/12/2025,Canteen lunch,Food & Dining,72.96,EXPENSE,UPI
+TXN00307,19-Jul-2025,Canteen lunch,Food & Dining,83.67,expense,Card
+TXN00237,30/05/2025,Ola auto,Transport,71.88,Expense,UPI
+TXN00590,16-Dec-2025,IRCTC train ticket,   ,Rs. 538.98,Expense,NetBanking
+TXN00193,2025-04-20,Doctor consultation,Health,623.28,Expense,NetBanking
+TXN00098,03-Feb-2025,Zomato order,,395.66,EXPENSE,Card
+TXN00272,10/06/2025,Zomato order,Food & Dining,₹426.86,EXPENSE,NetBanking
+TXN00164,16/04/2025,Cafe coffee,Food & Dining,91.00,Expense,Card
+TXN00390,2025-08-31,Month-end Uber ride,Transport,131.12,EXPENSE,NetBanking
+TXN00539,01-Dec-2025,Hostel PG rent,rent,7500.00,Expense,UPI
+TXN00536,03/11/2025,IRCTC train ticket,NA,412.79,EXPENSE,Card
+TXN00426,15/09/2025,Petrol,Transport,374.10,EXPENSE,UPI
+TXN00507,2025-11-23,Dominos pizza,Food & Dining,399.14,EXPENSE,Cash
+TXN00199,2025-04-30,Month-end Uber ride,Transport,₹170.96,EXPENSE,Card
+TXN00116,2025-03-07,Swiggy order,Food & Dining,421.31,EXPENSE,Cash
+TXN00229,19/05/2025,Local kirana store,grocery,247.68,Expense,NetBanking
+TXN00136,26/03/2025,Petrol,Transport,₹470.35,EXPENSE,UPI
+TXN00286,28/06/2025,Steam game purchase,Entertainment,672.05,EXPENSE,NetBanking
+TXN00304,21-Jul-2025,Canteen lunch,Food & Dining,136.96,EXPENSE,Card
+TXN00259,2025-06-12,Dominos pizza,Food & Dining,467.92,Expense,Cash
+TXN00379,2025-08-12,Uber ride,Transport,335.16,Expense,Card
+TXN00071,2025-02-02,Cafe coffee,Food & Dining,117.99,Expense,UPI
+TXN00318,17/07/2025,Fruits and vegetables,Groceries,282.70,EXPENSE,UPI
+TXN00213,2025-05-07,Swiggy order,Food & Dining,Rs. 396.35,Expense,Card
+TXN00503,2025-11-26,Canteen lunch,FOOD & DINING,66.61,expense,Cash
+TXN00090,20/02/2025,Doctor consultation,Health,693.54,expense,NetBanking
+TXN00498,12/11/2025,Canteen lunch,Food & Dining,128.97,EXPENSE,UPI
+TXN00048,2025-02-05,Mobile recharge Jio,Utilities,299.00,EXPENSE,UPI
+TXN00350,2025-08-09,Zomato order,Food & Dining,471.86,EXPENSE,UPI
+TXN00283,2025-06-14,Ola auto,Transport,144.51,EXPENSE,UPI
+TXN00126,02-Mar-2025,Local kirana store,Groceries,271.37,Expense,UPI
+TXN00525,26/11/2025,Uber ride,TRANSPORT,287.76,EXPENSE,Card
+TXN00491,2025-11-01,Hostel PG rent,Rent,7500.00,Expense,UPI
+TXN00076,24/02/2025,Uber ride,Transport,180.95,Expense,UPI
+TXN00144,23/03/2025,Coding platform subscription,Education,302.77,expense,UPI
+TXN00214,2025-05-25,Dominos pizza,Food & Dining,433.62,expense,Card
+TXN00556,2025-12-15,Canteen lunch,Food & Dining,65.84,EXPENSE,UPI
+TXN00263,23/06/2025,Swiggy order,Food & Dining,210.68,EXPENSE,NetBanking
+TXN00574,12-Dec-2025,Ola auto,Transport,₹106.39,Expense,UPI
+TXN90002,2025-03-14,Amount missing entry,Food & Dining,N/A,Expense,UPI
+TXN00035,04/01/2025,Metro recharge,transport,188.05,Expense,UPI
+TXN00558,11/12/2025,Swiggy order,Food & Dining,354.13,expense,Card
+TXN00486,2025-10-31 23:59:00,Late night Swiggy order,Food & Dining,383.24,EXPENSE,UPI
+TXN00332,13/07/2025,Pharmacy medicines,Health,247.85,EXPENSE,NetBanking
+TXN00248,2025-05-31 23:59:00,Late night Swiggy order,Food & Dining,245.37,Expense,NetBanking
+TXN00518,09/11/2025,Fruits and vegetables,Groceries,149.92,EXPENSE,UPI
+TXN00050,2025-02-18,Spotify premium,Subscriptions,119.00,expense,UPI
+TXN00396,2025-09-12,Netflix subscription,Subscriptions,199.00,expense,UPI
+TXN00527,29-Nov-2025,Steam game purchase,Fun,409.97,EXPENSE,UPI
+TXN00207,2025-05-08,Canteen lunch,Food & Dining,92.35,expense,UPI
+TXN00089,2025-02-12,Amazon purchase,Shopping,898.47,Expense,Cash
+TXN00361,16-Aug-2025,Zomato order,Food & Dining,422.22,expense,Cash
+TXN00230,31/05/2025,Uber ride,Transport,311.19,EXPENSE,UPI
+TXN00202,08-Apr-2025,Swiggy order,,390.42,expense,Cash
+TXN00143,2025-03-16,Doctor consultation,Health,459.86,Expense,UPI
+TXN00583,11-Dec-2025,Pharmacy medicines,Health,424.61,expense,Card
+TXN00060,16/02/2025,Dominos pizza,Food & Dining,₹335.05,expense,Cash
+TXN00309,2025-07-19,Zomato order,Food & Dining,474.12,expense,UPI
+TXN00537,15/11/2025,Swiggy order,NA,₹309.07,Expense,NetBanking
+TXN00457,2025-10-15,Cafe coffee,Food & Dining,220.80,EXPENSE,Cash
+TXN00551,02/12/2025,Zomato order,Food & Dining,502.51,Expense,NetBanking
+TXN00322,2025-07-31,Petrol,Transport,453.72,expense,NetBanking
+TXN00180,08-Apr-2025,Ola auto,Transport,55.15,expense,UPI
+TXN00246,2025-05-25,Pharmacy medicines,Health,359.82,EXPENSE,Cash
+TXN00401,11-Sep-2025,Canteen lunch,Food & Dining,₹69.60,EXPENSE,Cash
+TXN00092,2025-02-04,Coding platform subscription,Education,769.47,expense,UPI
+TXN00233,2025-05-15,Petrol,transport,406.81,expense,Cash
+TXN00016,2025-01-22,Zomato order,FOOD & DINING,257.49,EXPENSE,Card
+TXN00521,23/11/2025,Metro recharge,Transport,233.88,EXPENSE,NetBanking
+TXN00195,11-Apr-2025,Stationery and books,Education,611.03,Expense,UPI
+TXN00087,2025-02-03,Movie ticket PVR,Entertainment,491.94,expense,NetBanking
+TXN90001,31/02/2025,Impossible date entry,Shopping,500.00,Expense,UPI
+TXN00312,2025-07-20,Swiggy order,Food & Dining,240.20,expense,UPI
+TXN00024,2025-01-09,Cafe coffee,Food & Dining,101.25,expense,NetBanking
+TXN00290,25/06/2025,IRCTC train ticket,Travel,870.37,Expense,UPI
+TXN00419,25/09/2025,Dominos pizza,Food & Dining,452.81,Expense,NetBanking
+TXN00064,08-Feb-2025,Zomato order,Food & Dining,245.14,EXPENSE,NetBanking
+TXN00023,27-Jan-2025,Swiggy order,Food & Dining,170.27,Expense,Card
+TXN00410,14-Sep-2025,Zomato order,food,467.12,EXPENSE,UPI
+TXN00325,19/07/2025,Metro recharge,Travel - local,214.31,EXPENSE,Card
+TXN00040,31/01/2025,Flipkart order,Shopping,1612.60,EXPENSE,NetBanking
+TXN00434,2025-09-22,Myntra clothes,SHOPPING ,1516.41,EXPENSE,Card
+TXN00250,2025-06-01 00:01:00,Midnight Zomato order,Food & Dining,393.81,expense,Cash
+TXN00122,19-Mar-2025,Swiggy order, Food & Dining ,468.01,Expense,Card
+TXN00387,14-Aug-2025,Stationery and books,Education,372.19,expense,UPI
+TXN00300,2025-07-05,Dominos pizza,Food and Dining,331.27,EXPENSE,Card
+TXN00341,13/07/2025,Zomato order,   ,273.80,EXPENSE,UPI
+TXN00011,03-Jan-2025,Zomato order,Food & Dining,309.18,EXPENSE,Card
+TXN00249,31/05/2025,Month-end Uber ride,Transport,₹187.18,EXPENSE,Cash
+TXN00003,12/01/2025,Netflix subscription,Subscriptions,199.00,EXPENSE,UPI
+TXN00528,2025-11-23,Bowling night,Entertainment,478.20,EXPENSE,UPI
+TXN00366,14-Aug-2025,Dominos pizza,Food & Dining,284.71,EXPENSE,UPI
+TXN00542,2025-12-18,Spotify premium,Subscriptions,119.00,expense,UPI
+TXN00142,29/03/2025,Doctor consultation,Health,551.91,expense,UPI
+TXN00506,22/11/2025,Canteen lunch,Food and Dining,83.65,expense,Cash
+TXN00315,24/07/2025,Canteen lunch,Food & Dining,70.51,EXPENSE,Card
+TXN00427,30/09/2025,Petrol,Travel - local,442.94,expense,UPI
+TXN00409,2025-09-27,Cafe coffee,Food & Dining,207.23,expense,Card
+TXN00473,2025-10-27,Ola auto,transport,57.94,EXPENSE,NetBanking
+TXN00058,2025-02-08,Dominos pizza,Food and Dining,347.47,Expense,Cash
+TXN00313,2025-07-29,Zomato order,Food & Dining,393.34,EXPENSE,UPI
+TXN00027,2025-01-24,BigBasket groceries,Groceries,636.82,Expense,Card
+TXN00569,31/12/2025,Petrol,Transport,272.22,expense,NetBanking
+TXN00285,2025-06-20,Steam game purchase,Entertainment,684.89,Expense,UPI
+TXN00153,01/04/2025,Hostel PG rent,Rent & Housing,7500.00,Expense,UPI
+TXN00402,06/09/2025,Cafe coffee,Food & Dining,111.96,expense,NetBanking
+TXN00130,2025-03-22,Metro recharge,Transport,222.52,EXPENSE,Cash
+TXN00291,2025-06-30 23:59:00,Late night Swiggy order,Food & Dining,310.92,EXPENSE,Card
+TXN00282,2025-06-17,Uber ride,Transport,354.03,Expense,UPI
+TXN00022,08-Jan-2025,Dominos pizza,Food & Dining,489.61,Expense,UPI
+TXN00082,2025-02-14,Uber ride,Transport,280.64,Expense,NetBanking
+TXN00166,24-Apr-2025,Dominos pizza,food,507.12,Expense,NetBanking
+TXN00494,18/11/2025,Spotify premium,subscription,119.00,EXPENSE,UPI
+TXN00362,29/08/2025,Zomato order,Food & Dining,207.47,EXPENSE,NetBanking
+TXN00459,26/10/2025,Swiggy order,Food & Dining,353.49,EXPENSE,Card
+TXN00107,2025-03-12,Canteen lunch,Food & Dining,131.92,EXPENSE,UPI
+TXN00482,26/10/2025,Flipkart order,Shopping,1979.58,EXPENSE,NetBanking
+TXN00570,2025-12-02,Metro recharge,Transport,115.16,EXPENSE,Cash
+TXN00236,2025-05-14,Ola auto,Transport,53.77,expense,UPI
+TXN00544,31-Dec-2025,Canteen lunch,Food & Dining,135.27,EXPENSE,Card
+TXN00433,30/09/2025,Steam game purchase,Entertainment,398.03,expense,Cash
+TXN00441,30/09/2025,Month-end Uber ride,Transport,228.70,expense,Card
+TXN00398,22/09/2025,Dominos pizza,Food & Dining,357.95,expense,UPI
+TXN00198,2025-04-30 23:59:00,Late night Swiggy order,Food & Dining,245.46,expense,UPI
+TXN00365,17-Aug-2025,Dominos pizza,food,353.21,expense,NetBanking
+TXN00063,02-Feb-2025,Zomato order,Food & Dining,316.89,expense,Card
+TXN00007,01/01/2025,Dominos pizza,Food & Dining,446.44,EXPENSE,NetBanking
+TXN00196,29-Apr-2025,Bus ticket home,Travel,452.86,expense,Cash
+TXN00471,25-Oct-2025,Ola auto,Transport,124.66,Expense,Cash
+TXN00538,12/11/2025,UPI transfer to friend,,626.78,EXPENSE,NetBanking
+TXN00093,04-Feb-2025,Stationery and books,Education,633.83,EXPENSE,NetBanking
+TXN00385,2025-08-22,Flipkart order,Shopping,951.37,Expense,UPI
+TXN00279,22-Jun-2025,Petrol,Transport,437.72,EXPENSE,UPI
+TXN00505,10-Nov-2025,Dominos pizza,Food & Dining,Rs. 362.42,EXPENSE,UPI
+TXN00561,04/12/2025,Dominos pizza,Food & Dining,361.69,Expense,Cash
+TXN00495,29/11/2025,Swiggy order,food,173.41,Expense,Card
+TXN00029,2025-01-12,Petrol,Transport,265.80,EXPENSE,UPI
+TXN00075,07-Feb-2025,Local kirana store,Groceries,341.55,expense,NetBanking
+TXN00042,31/01/2025,Month-end Uber ride,Travel - local,164.83,Expense,UPI
+TXN00170,18/04/2025,Dominos pizza,Food & Dining,259.44,expense,Cash
+TXN00017,28/01/2025,Zomato order,Food & Dining,₹259.15,expense,UPI
+TXN00238,2025-05-02,Uber ride,Transport,138.12,EXPENSE,Card
+TXN00191,21/04/2025,Myntra clothes,Shopping,2015.68,Expense,Cash
+TXN00256,12/06/2025,Netflix subscription,subscription,199.00,expense,UPI
+TXN00160,23/04/2025,Swiggy order,FOOD & DINING,228.46,EXPENSE,Cash
+TXN00576,2025-12-27,Metro recharge,Transport,₹396.73,EXPENSE,NetBanking
+TXN00502,12/11/2025,Cafe coffee,Food & Dining,247.13,expense,NetBanking
+TXN00112,2025-03-06,Zomato order, Food & Dining ,₹430.43,expense,Card
+TXN00253,10-May-2025,Payment ref 88231,,588.14,Expense,NetBanking
+TXN00008,2025-01-08,Cafe coffee,Food & Dining,166.37,expense,Card
+TXN00329,10/07/2025,Bowling night,Entertainment,394.77,EXPENSE,UPI
+TXN00047,01-Feb-2025,Hostel PG rent,Rent & Housing,7500.00,Expense,UPI
+TXN00120,21/03/2025,Canteen lunch,food,100.75,expense,NetBanking
+TXN00440,2025-09-30 23:59:00,Late night Swiggy order,Food & Dining,277.40,EXPENSE,Cash
+TXN00225,2025-05-08,Zomato order,Food & Dining,220.27,EXPENSE,Cash
+TXN00436,09/09/2025,Stationery and books,Education,534.24,EXPENSE,NetBanking
+TXN00347,2025-08-27,Zomato order,Food & Dining,440.15,Expense,UPI
+TXN00145,08/03/2025,Stationery and books,Education,205.53,EXPENSE,NetBanking
+TXN00463,2025-10-15,Canteen lunch,Food & Dining,132.42,EXPENSE,UPI
+TXN00096,28/02/2025,Month-end Uber ride,Transport,237.50,EXPENSE,Card
+TXN00476,2025-10-03,Petrol,Transport,233.26,EXPENSE,Cash
+TXN00412,28-Sep-2025,Cafe coffee, Food & Dining ,142.75,expense,Card
+TXN00026,15/01/2025,Fruits and vegetables,Groceries,128.57,expense,UPI
+TXN00078,02-Feb-2025,Ola auto,Transport,155.29,EXPENSE,UPI
+TXN00557,15-Dec-2025,Swiggy order,Food & Dining,293.00,Expense,Cash
+TXN00165,25/04/2025,Canteen lunch,Food & Dining,91.20,EXPENSE,Cash
+TXN00345,12-Aug-2025,Netflix subscription,Subscriptions,199.00,Expense,UPI
+TXN00470,02/10/2025,Ola auto,Transport,74.43,EXPENSE,Cash
+TXN00319,30/07/2025,Local kirana store,Groceries,302.67,Expense,Cash
+TXN00581,05/12/2025,Amazon purchase,Shopping,1798.54,EXPENSE,Cash
+TXN00232,18-May-2025,Ola auto,Transport,49.01,EXPENSE,UPI
+TXN00448,12-Oct-2025,Netflix subscription,subscription,199.00,expense,UPI
+TXN00414,2025-09-21,Dominos pizza,Food & Dining,289.91,expense,NetBanking
+TXN00327,2025-07-29,Bowling night,Entertainment,482.95,expense,Card
+TXN00057,2025-02-02,Zomato order,Food & Dining,472.28,Expense,UPI
+TXN90003,2024-12-31,Last year's bill,Utilities,420.00,Expense,UPI
+TXN00388,2025-08-10,Stationery and books,Education,532.96,expense,NetBanking
+TXN00094,09/02/2025,IRCTC train ticket,Travel,553.58,Expense,UPI
+TXN00036,01/01/2025,Steam game purchase,Entertainment,867.67,EXPENSE,Card
+TXN00534,30/11/2025,Month-end Uber ride,Transport,299.92,EXPENSE,Cash
+TXN00490,23/10/2025,Netflix subscription,NA,199.00,Expense,UPI
+TXN00553,2025-12-20,Cafe coffee,Food & Dining,198.63,EXPENSE,Cash
+TXN00273,2025-06-22,Dominos pizza,Food & Dining,₹421.37,EXPENSE,UPI
+TXN00522,2025-11-23,Metro recharge,Transport,374.94,Expense,Cash
+TXN00439,20-Sep-2025,Electricity bill,Utilities,498.09,EXPENSE,UPI
+TXN00423,2025-09-02,Fruits and vegetables,Groceries,170.39,expense,UPI
+TXN00351,18-Aug-2025,Swiggy order,FOOD & DINING,240.21,Expense,UPI
+TXN00510,2025-11-22,Zomato order,Food & Dining,396.75,expense,Card
+TXN00265,2025-06-15,Zomato order,Food & Dining,₹502.00,expense,UPI
+TXN00123,04/03/2025,Zomato order,Food & Dining,Rs. 382.83,EXPENSE,Card
+TXN00437,2025-09-11,IRCTC train ticket,Travel,373.35,expense,UPI
+TXN00217,2025-05-09,Swiggy order,Food & Dining,174.57,EXPENSE,UPI
+TXN00467,13/10/2025,BigBasket groceries,Groceries,896.72,expense,Card
+TXN00449,18/10/2025,Spotify premium,Subscriptions,119.00,Expense,UPI
+TXN00113,26-Mar-2025,Cafe coffee,Food & Dining,203.88,EXPENSE,UPI
+TXN00194,15/04/2025,Doctor consultation,Health,474.23,expense,NetBanking
+TXN00444,01-Sep-2025,Amazon purchase,,1061.46,expense,UPI
+TXN00493,12-Nov-2025,Netflix subscription,Subscriptions,199.00,expense,UPI
+TXN00084,09/02/2025,Ola auto,Transport,87.49,Expense,Card
+TXN00128,14-Mar-2025,Local kirana store,Groceries,98.89,expense,Card
+TXN00492,05-Nov-2025,Mobile recharge Jio,Bills,299.00,EXPENSE,UPI
+TXN00224,05/05/2025,Swiggy order,Food & Dining,419.57,expense,Card
+TXN00288,02-Jun-2025,Flipkart order,Shopping,1330.55,expense,UPI
+TXN00211,09/05/2025,Canteen lunch,FOOD & DINING,78.44,EXPENSE,UPI
+TXN00097,2025-03-01 00:01:00,Midnight Zomato order,Food & Dining,301.08,Expense,Card
+TXN00587,2025-12-31 23:59:00,Late night Swiggy order,Food & Dining,403.94,EXPENSE,Card
+TXN00529,2025-11-17,Steam game purchase,Entertainment,356.97,EXPENSE,UPI
+TXN00004,18/01/2025,Spotify premium,Subscriptions,119.00,EXPENSE,UPI
+TXN00119,09-Mar-2025,Canteen lunch,food,129.15,expense,Card
+TXN00415,29/09/2025,Swiggy order,food,₹408.39,Expense,Card
+TXN00497,09/11/2025,Cafe coffee,Food & Dining,96.23,expense,UPI
+TXN00541,12-Dec-2025,Netflix subscription,Subscriptions,199.00,Expense,UPI
+TXN00484,12-Oct-2025,Bus ticket home,Travel,364.14,Expense,UPI
+TXN00559,24-Dec-2025,Canteen lunch,Food & Dining,139.04,expense,Card
+TXN00245,25/05/2025,Amazon purchase,Shopping,"₹1,711.79",Expense,Card
+TXN00252,11-May-2025,BigBasket groceries,,546.99,Expense,Cash
+TXN00056,2025-02-23,Zomato order,Food & Dining,394.58,expense,UPI
+TXN00005,03-Jan-2025,Dominos pizza,Food & Dining,456.67,EXPENSE,UPI
+TXN00405,2025-09-01,Cafe coffee,Food & Dining,168.16,EXPENSE,UPI
+TXN00241,16-May-2025,Bowling night,Entertainment,331.33,expense,NetBanking
+TXN00147,2025-03-31 23:59:00,Late night Swiggy order, Food & Dining ,314.12,EXPENSE,Cash
+TXN00177,18/04/2025,Fruits and vegetables,Groceries,110.42,EXPENSE,Card
+TXN00420,21/09/2025,Fruits and vegetables,grocery,297.31,EXPENSE,Card
+TXN00268,15/06/2025,Swiggy order,FOOD & DINING,336.40,expense,Cash
+TXN00001,2025-01-01,Hostel PG rent,Rent & Housing,7500.00,EXPENSE,UPI
+TXN00006,03/01/2025,Zomato order,Food & Dining,254.34,EXPENSE,NetBanking
+TXN00156,18/04/2025,Spotify premium,Subscriptions,119.00,Expense,UPI
+TXN00447,05-Oct-2025,Mobile recharge Jio,Utilities,299.00,EXPENSE,UPI
+TXN00134,2025-03-10,Metro recharge,Transport,163.05,expense,NetBanking
+TXN00480,22-Oct-2025,Amazon purchase,Shopping,1703.25,EXPENSE,NetBanking
+TXN00188,18-Apr-2025,Steam game purchase,Entertainment,499.86,Expense,Card
+TXN00158,09/04/2025,Swiggy order,Food & Dining,267.47,expense,NetBanking
+TXN00477,21/10/2025,Uber ride,Transport,239.46,Expense,UPI
+TXN00046,25-Jan-2025,Unknown merchant,NA,559.50,Expense,UPI
+TXN00501,11/11/2025,Cafe coffee,Food & Dining,Rs. 255.53,Expense,Cash
+TXN00418,25/09/2025,Swiggy order,Food & Dining,360.94,expense,Cash
+TXN00247,2025-05-21,Coding platform subscription,Education,521.11,EXPENSE,Card
+TXN00178,21/04/2025,BigBasket groceries,Groceries,₹341.17,EXPENSE,UPI
+TXN00563,2025-12-02,Zomato order,Food & Dining,278.67,Expense,Cash
+TXN00274,18-Jun-2025,Local kirana store,Groceries,210.77,expense,Card
+TXN00407,10-Sep-2025,Cafe coffee,Food & Dining,109.58,EXPENSE,UPI
+TXN00328,08/07/2025,Bowling night,Entertainment,Rs. 394.30,EXPENSE,Cash
+TXN00453,14-Oct-2025,Zomato order,Food & Dining,303.86,Expense,UPI
+TXN00223,19/05/2025,Zomato order, Food & Dining ,394.01,Expense,UPI
+TXN00289,2025-06-08,Doctor consultation,Health,598.71,Expense,Cash
+TXN00326,22-Jul-2025,Uber ride,Transport,Rs. 157.81,expense,UPI
+TXN00468,01-Oct-2025,BigBasket groceries,Groceries,491.21,Expense,UPI
+TXN00578,2025-12-26,Myntra clothes,Shopping,2177.54,Expense,NetBanking
+TXN00234,02/05/2025,Metro recharge,Transport,₹169.44,expense,Card
+TXN00306,04-Jul-2025,Cafe coffee,Food & Dining,130.32,Expense,NetBanking
+TXN00303,2025-07-31,Cafe coffee, Food & Dining ,148.75,Expense,NetBanking
+TXN00091,2025-02-22,Pharmacy medicines,Health,382.33,EXPENSE,Card
+TXN00424,15/09/2025,Local kirana store,groceries ,202.02,EXPENSE,UPI
+TXN00358,08/08/2025,Dominos pizza,Food & Dining,580.90,EXPENSE,UPI
+TXN00070,14-Feb-2025,Swiggy order,Food & Dining,315.41,EXPENSE,UPI
+TXN00489,2025-10-11,Pharmacy medicines,,381.00,expense,UPI
+TXN00520,2025-11-30,Petrol,Transport,368.50,EXPENSE,Card
+TXN00140,01/03/2025,Amazon purchase,Shopping,397.05,expense,Cash
+TXN00565,30/12/2025,Local kirana store,Groceries,235.98,expense,Card
+TXN00240,13/05/2025,Bowling night,Entertainment,482.80,Expense,NetBanking
+TXN00244,2025-05-27,Flipkart order,SHOPPING ,1755.90,expense,NetBanking
+TXN00167,2025-04-16,Swiggy order,Food & Dining,230.21,expense,Cash
+TXN00183,2025-04-10,Ola auto,Transport,52.97,Expense,UPI
+TXN00340,2025-07-29,Pharmacy medicines,NA,441.80,expense,Card
+TXN00018,09/01/2025,Cafe coffee,Food & Dining,167.08,Expense,Card
+TXN00015,19-Jan-2025,Canteen lunch,Food & Dining,75.38,EXPENSE,UPI
+TXN00088,2025-02-05,Myntra clothes,Shopping,2086.54,EXPENSE,UPI
+TXN00575,17/12/2025,Petrol,Transport,335.11,expense,NetBanking
+TXN00585,17-Dec-2025,Bus ticket home,Travel,622.73,EXPENSE,NetBanking
+TXN00068,02/02/2025,Zomato order,Food & Dining,401.73,expense,NetBanking
+TXN00516,15/11/2025,Canteen lunch,food,121.05,EXPENSE,NetBanking
+TXN00321,31/07/2025,Petrol,Transport,222.59,expense,UPI
+TXN00227,13/05/2025,Fruits and vegetables,Groceries,190.10,EXPENSE,Cash
+TXN00146,2025-03-02,Bus ticket home,Travel,500.83,expense,UPI
+TXN00378,05/08/2025,Ola auto,Transport,118.81,expense,UPI
+TXN00127,30/03/2025,Fruits and vegetables,Groceries,261.30,expense,UPI
+TXN00118,01-Mar-2025,Swiggy order,Food & Dining,371.21,expense,Cash
+TXN00159,05-Apr-2025,Zomato order,Food & Dining,231.28,EXPENSE,Cash
+TXN00200,2025-05-01 00:01:00,Midnight Zomato order,FOOD & DINING,268.07,Expense,NetBanking
+TXN00336,2025-07-23,Electricity bill,Utilities,379.69,EXPENSE,Cash
+TXN00044,08/01/2025,Ola auto,,46.95,expense,NetBanking
+TXN00080,04/02/2025,Petrol,Transport,482.48,expense,NetBanking
+TXN00317,2025-07-26,BigBasket groceries,Groceries,623.64,Expense,Card
+TXN00568,2025-12-03,BigBasket groceries,GROCERIES,867.14,Expense,NetBanking
+TXN00054,2025-02-03,Swiggy order,Food & Dining,268.19,Expense,NetBanking
+TXN00043,2025-02-01 00:01:00,Midnight Zomato order, Food & Dining ,222.37,expense,Card
+TXN00392,2025-08-15,Ola auto,NA,119.43,expense,Cash
+TXN00269,30-Jun-2025,Swiggy order,Food & Dining,351.80,EXPENSE,UPI
+TXN00464,03/10/2025,Cafe coffee,Food & Dining,₹250.89,expense,UPI
+TXN00395,2025-09-05,Mobile recharge Jio,Utilities,299.00,expense,UPI
+TXN00014,2025-01-18,Zomato order,Food & Dining,279.68,EXPENSE,NetBanking
+TXN00028,2025-01-19,Fruits and vegetables,Groceries,185.69,EXPENSE,NetBanking
+TXN00281,28-Jun-2025,Metro recharge,Travel - local,130.11,expense,Cash
+TXN00584,13/12/2025,IRCTC train ticket,Travel,1191.55,expense,Card
+TXN00450,29/10/2025,Canteen lunch,FOOD & DINING,121.30,EXPENSE,UPI
+TXN00033,18/01/2025,Metro recharge,Transport,358.23,expense,UPI
+TXN00546,05/12/2025,Canteen lunch,Food & Dining,110.00,Expense,NetBanking
+TXN00053,2025-02-17,Cafe coffee,FOOD & DINING,166.75,expense,UPI
+TXN00526,2025-11-23,Metro recharge,Transport,119.48,expense,NetBanking
+TXN00479,12-Oct-2025,Flipkart order,Shopping,670.99,EXPENSE,Cash
+TXN00108,2025-03-07,Canteen lunch, Food & Dining ,₹114.57,Expense,UPI
+TXN00504,14-Nov-2025,Zomato order,Food & Dining,384.83,Expense,UPI
+TXN00384,2025-08-12,Steam game purchase,Entertainment,204.27,EXPENSE,UPI
+TXN00359,2025-08-10,Dominos pizza,FOOD & DINING,410.31,EXPENSE,UPI
+TXN00381,2025-08-28,Petrol,Transport,368.29,Expense,NetBanking
+TXN00129,22-Mar-2025,Metro recharge,Transport,354.40,expense,Card
+TXN00339,2025-08-01 00:01:00,Midnight Zomato order,Food & Dining,396.19,expense,Card
+TXN00121,31/03/2025,Canteen lunch,Food & Dining,62.21,Expense,Card
+TXN00373,2025-08-04,Petrol,Transport,423.38,EXPENSE,Card
+TXN00065,2025-02-05,Cafe coffee,Food & Dining,Rs. 161.72,EXPENSE,Card
+TXN00012,2025-01-20,Canteen lunch,Food and Dining,81.16,expense,UPI
+TXN00438,10/09/2025,Bus ticket home,Travel,685.46,expense,Cash
+TXN00095,2025-02-28 23:59:00,Late night Swiggy order,Food & Dining,₹379.40,EXPENSE,UPI
+TXN00086,15/02/2025,Uber ride,Transport,270.14,EXPENSE,NetBanking
+TXN00212,04-May-2025,Canteen lunch,Food & Dining,119.43,EXPENSE,UPI
+TXN00231,2025-05-22,Metro recharge,transport,124.36,EXPENSE,UPI
+TXN00535,2025-12-01 00:01:00,Midnight Zomato order,Food & Dining,305.14,EXPENSE,Cash
+TXN00301,09/07/2025,Cafe coffee,Food & Dining,203.36,EXPENSE,Cash
+TXN00383,06-Aug-2025,Uber ride,Transport,169.25,Expense,Card
+TXN00186,2025-04-04,Ola auto,Transport,123.66,EXPENSE,Card
+TXN00481,2025-10-03,Myntra clothes,Shopping,2120.79,EXPENSE,NetBanking
+TXN00442,2025-10-01 00:01:00,Midnight Zomato order,Food & Dining,362.64,Expense,NetBanking
+TXN00400,2025-09-07,Canteen lunch,Food & Dining,121.39,Expense,Card
+TXN00228,2025-05-28,Local kirana store,Groceries,238.90,expense,Cash
+TXN00455,18/10/2025,Swiggy order,Food & Dining,236.53,EXPENSE,Cash
+TXN00139,10-Mar-2025,Bowling night,Entertainment,267.39,expense,UPI
+TXN00203,01/05/2025,Hostel PG rent,Rent & Housing,7500.00,Expense,UPI
+TXN00331,2025-07-04,Myntra clothes,SHOPPING ,Rs. 665.23,EXPENSE,NetBanking
+TXN00310,24-Jul-2025,Dominos pizza,Food & Dining,423.85,Expense,Card
+TXN00137,03-Mar-2025,Bowling night,Entertainment,285.14,EXPENSE,NetBanking
+TXN00523,04/11/2025,Ola auto,Travel - local,56.29,Expense,UPI
+TXN00560,05-Dec-2025,Cafe coffee,Food & Dining,219.31,expense,NetBanking
+TXN00335,2025-07-14,Coding platform subscription,Education,769.53,EXPENSE,Card
+TXN00163,23-Apr-2025,Dominos pizza,Food & Dining,256.84,EXPENSE,NetBanking
+TXN00161,2025-04-11,Cafe coffee,FOOD & DINING,182.24,Expense,Cash
+TXN00117,10/03/2025,Canteen lunch,Food & Dining,Rs. 125.64,Expense,UPI
+TXN00176,2025-04-27,Local kirana store,Groceries,102.11,EXPENSE,UPI
+TXN00083,09-Feb-2025,Metro recharge,Travel - local,161.28,EXPENSE,Card
+TXN00041,2025-01-31 23:59:00,Late night Swiggy order,Food & Dining,429.62,Expense,NetBanking
+TXN00037,2025-01-25,Bowling night,Fun,253.60,Expense,UPI
+TXN00465,29/10/2025,Cafe coffee,Food & Dining,149.43,Expense,UPI
+TXN00577,05-Dec-2025,Movie ticket PVR,Entertainment,688.79,EXPENSE,Cash
+TXN00208,2025-05-22,Canteen lunch,Food & Dining,106.52,Expense,Cash
+TXN00293,2025-07-01 00:01:00,Midnight Zomato order,FOOD & DINING,264.87,EXPENSE,UPI
+TXN00314,26/07/2025,Canteen lunch, Food & Dining ,95.27,Expense,NetBanking
+TXN00550,02-Dec-2025,Dominos pizza,Food & Dining,₹538.83,EXPENSE,UPI
+TXN00555,2025-12-08,Cafe coffee,Food & Dining,226.80,expense,Cash
+TXN00346,18/08/2025,Spotify premium,Subscriptions,119.00,expense,UPI
+TXN00172,05-Apr-2025,Cafe coffee,Food & Dining,237.36,EXPENSE,UPI
+TXN00149,2025-04-01 00:01:00,Midnight Zomato order,Food & Dining,319.09,EXPENSE,Cash
+TXN00475,04/10/2025,Metro recharge,TRANSPORT,114.32,EXPENSE,Cash
+TXN00294,12/06/2025,Ola auto,   ,84.98,EXPENSE,UPI
+TXN00586,23/12/2025,Bus ticket home,Travel,503.32,Expense,Cash
+TXN00081,19-Feb-2025,Ola auto,Transport,111.34,Expense,NetBanking
+TXN00458,2025-10-17,Dominos pizza,Food & Dining,396.53,expense,UPI
+TXN00500,29/11/2025,Cafe coffee,food,₹158.00,EXPENSE,Cash
+TXN00333,2025-07-19,Doctor consultation,Health,596.91,EXPENSE,UPI
+TXN00364,18/08/2025,Dominos pizza,Food & Dining,499.25,expense,Cash
+TXN00292,2025-06-30,Month-end Uber ride,Transport,280.68,expense,UPI
+TXN00334,21-Jul-2025,Stationery and books,Education,159.41,expense,Cash
+TXN00204,05/05/2025,Mobile recharge Jio,Utilities,299.00,Expense,UPI
+TXN00360,16/08/2025,Zomato order,Food & Dining,468.08,expense,Cash
+TXN00125,13-Mar-2025,BigBasket groceries,Groceries,839.70,Expense,UPI
+TXN00422,15-Sep-2025,Local kirana store,groceries ,250.47,EXPENSE,Card
+TXN00021,06/01/2025,Swiggy order,Food & Dining,307.92,Expense,Card
+TXN00353,2025-08-12,Zomato order,Food & Dining,448.59,Expense,UPI
+TXN00264,18-Jun-2025,Zomato order, Food & Dining ,318.72,EXPENSE,UPI
+TXN00369,13-Aug-2025,Local kirana store,Groceries,192.32,expense,UPI
+TXN00370,2025-08-14,Local kirana store,Groceries,₹164.38,EXPENSE,Card
+TXN00267,2025-06-14,Canteen lunch,Food & Dining,126.78,Expense,Cash
+TXN00343,01-Aug-2025,Hostel PG rent,Rent,7500.00,expense,UPI
+TXN00461,2025-10-30,Dominos pizza,Food & Dining,285.91,Expense,NetBanking
+TXN00099,01-Feb-2025,Zomato order,   ,293.41,expense,UPI
+TXN00488,2025-11-01 00:01:00,Midnight Zomato order,food,226.68,Expense,Card
+TXN00261,05-Jun-2025,Dominos pizza,Food & Dining,574.69,expense,Cash
+TXN00221,31/05/2025,Swiggy order,Food & Dining,176.44,expense,Cash
+TXN00062,14-Feb-2025,Canteen lunch,Food & Dining,92.89,EXPENSE,UPI
+TXN00168,01/04/2025,Cafe coffee,Food & Dining,156.11,expense,Cash
+TXN00102,12/03/2025,Netflix subscription,Subscriptions,199.00,expense,UPI
+TXN00408,06-Sep-2025,Canteen lunch,Food & Dining,124.11,Expense,NetBanking
+TXN00049,2025-02-12,Netflix subscription,Subscriptions,199.00,EXPENSE,UPI
+TXN00257,18-Jun-2025,Spotify premium,Subscriptions,119.00,Expense,UPI
+TXN00308,27/07/2025,Zomato order,Food & Dining,403.80,expense,Card
+TXN00499,09/11/2025,Canteen lunch, Food & Dining ,69.96,Expense,Card
+TXN00596,18-Nov-2025,Flipkart refund - defective,Shopping,-1450.00,REFUND,UPI
+TXN00547,2025-12-03,Dominos pizza,Food & Dining,425.90,EXPENSE,UPI
+TXN00530,08-Nov-2025,Amazon purchase,Shopping,1959.78,Expense,UPI
+TXN00138,03-Mar-2025,Steam game purchase,Entertainment,772.90,expense,UPI
+TXN00512,05-Nov-2025,Zomato order,Food & Dining,468.55,expense,Cash
+TXN00432,17-Sep-2025,Bowling night,Fun,382.94,expense,Card
+TXN00181,2025-04-15,Ola auto,Transport,Rs. 123.94,Expense,Card
+TXN00010,09-Jan-2025,Canteen lunch,Food & Dining,72.44,expense,Card
+TXN00485,26/10/2025,Bus ticket home,Travel,280.40,expense,UPI
+TXN00154,05/04/2025,Mobile recharge Jio,Utilities,299.00,expense,UPI
+TXN00150,27-Mar-2025,IRCTC train ticket,   ,947.35,expense,NetBanking
+TXN00201,18-Apr-2025,Ola auto,,41.22,expense,UPI
+TXN00391,2025-09-01 00:01:00,Midnight Zomato order,Food & Dining,209.95,expense,UPI
+TXN00443,2025-09-21,Swiggy order,NA,374.55,EXPENSE,NetBanking
+TXN00242,29-May-2025,Movie ticket PVR,Entertainment,444.41,Expense,Card
+TXN00277,13/06/2025,Fruits and vegetables,GROCERIES,146.71,Expense,Cash
+TXN00103,2025-03-18,Spotify premium,Subscriptions,119.00,EXPENSE,UPI
+TXN00235,03-May-2025,Petrol,Travel - local,406.22,EXPENSE,Card
+TXN00135,15/03/2025,Metro recharge,Transport,232.54,EXPENSE,UPI
+TXN00185,23-Apr-2025,Petrol,Transport,259.50,EXPENSE,NetBanking
+TXN00462,10/10/2025,Zomato order,food,208.52,Expense,UPI
+TXN00287,11/06/2025,Myntra clothes,SHOPPING ,1565.56,EXPENSE,Cash
+TXN00411,19/09/2025,Cafe coffee,food,158.08,Expense,UPI
+TXN00374,18/08/2025,Ola auto,Transport,47.20,EXPENSE,NetBanking
+TXN00382,20-Aug-2025,Uber ride,Transport,359.43,expense,Card
+TXN00430,2025-09-17,Uber ride,TRANSPORT,277.38,expense,UPI
+TXN00593,30/06/2025,Myntra refund - size exchange,Shopping,-1299.00,Refund,Cash
+TXN00435,11-Sep-2025,Amazon purchase,Shopping,498.46,EXPENSE,Cash
+TXN00511,2025-11-26,Dominos pizza,Food & Dining,512.46,expense,UPI
+TXN00189,17-Apr-2025,Movie ticket PVR,Entertainment,541.39,EXPENSE,UPI
+TXN00375,22-Aug-2025,Metro recharge,Transport,136.67,Expense,Card
+TXN00352,22-Aug-2025,Zomato order, Food & Dining ,474.59,expense,UPI
+TXN00483,13-Oct-2025,Pharmacy medicines,Health,403.13,Expense,UPI
+TXN00276,2025-06-28,Local kirana store,Groceries,130.94,EXPENSE,UPI
+TXN00243,09-May-2025,Flipkart order,shopping,295.26,EXPENSE,UPI
+TXN00270,09/06/2025,Zomato order,Food & Dining,Rs. 442.71,Expense,Cash
+TXN00562,09-Dec-2025,Zomato order,Food & Dining,332.86,expense,UPI
+TXN00192,05-Apr-2025,Flipkart order,Shopping,1012.10,expense,NetBanking
+TXN00266,30/06/2025,Cafe coffee,Food and Dining,211.82,EXPENSE,NetBanking
+TXN00371,31/08/2025,Local kirana store,Groceries,121.21,EXPENSE,Cash
+TXN00334,21-Jul-2025,Stationery and books,Education,159.41,expense,Cash
+TXN00104,2025-03-03,Zomato order,Food & Dining,501.32,expense,UPI
+TXN00389,2025-08-31 23:59:00,Late night Swiggy order,Food & Dining,349.06,Expense,UPI
+TXN00216,06/05/2025,Canteen lunch,Food & Dining,84.18,EXPENSE,NetBanking
+TXN00013,18-Jan-2025,Cafe coffee,Food & Dining,111.22,EXPENSE,Cash
+TXN00009,25/01/2025,Zomato order,Food & Dining,453.98,expense,Cash
+TXN00324,18/07/2025,Metro recharge,Transport,137.08,Expense,Card
+TXN00472,29/10/2025,Uber ride,Travel - local,Rs. 112.98,Expense,Card
+TXN00531,18/11/2025,Myntra clothes,Shopping,1472.87,expense,Cash
+TXN00124,14-Mar-2025,Canteen lunch,Food & Dining,108.50,Expense,NetBanking
+TXN00469,21/10/2025,Fruits and vegetables,Groceries,167.06,expense,UPI
+TXN00179,2025-04-08,BigBasket groceries,Groceries,419.62,EXPENSE,UPI
+TXN00404,13-Sep-2025,Zomato order,Food & Dining,473.00,EXPENSE,UPI
+TXN00356,2025-08-24,Zomato order,Food & Dining,201.61,Expense,Cash
+TXN00515,05/11/2025,Dominos pizza,Food & Dining,487.67,EXPENSE,Card
+TXN00034,2025-01-22,Uber ride,Transport,346.59,expense,Card
+TXN00554,10-Dec-2025,Dominos pizza,Food & Dining,474.67,Expense,Card
