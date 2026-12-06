@@ -34,3 +34,21 @@ CREATE TABLE dim_date (
   is_weekend    CHAR(1)      NOT NULL CONSTRAINT ck_dd_weekend CHECK (is_weekend IN ('Y','N'))
 );
 
+CREATE TABLE fact_expense (
+  expense_id       NUMBER GENERATED ALWAYS AS IDENTITY CONSTRAINT pk_fact_expense PRIMARY KEY,
+  txn_id           VARCHAR2(20)  NOT NULL CONSTRAINT uq_fact_txn UNIQUE,      -- natural key: blocks duplicates
+  date_key         NUMBER(8)     NOT NULL CONSTRAINT fk_fact_date REFERENCES dim_date (date_key),
+  txn_date         DATE          NOT NULL,                                     -- calendar date, time part = 00:00
+  category_id      NUMBER(3)     NOT NULL CONSTRAINT fk_fact_category REFERENCES dim_category (category_id),
+  description      VARCHAR2(200),
+  amount           NUMBER(12,2)  NOT NULL CONSTRAINT ck_fact_amount_pos CHECK (amount > 0),   -- magnitude only
+  txn_type         VARCHAR2(7)   NOT NULL CONSTRAINT ck_fact_type CHECK (txn_type IN ('EXPENSE','REFUND')),
+  payment_mode     VARCHAR2(20),
+  category_source  VARCHAR2(7)   NOT NULL CONSTRAINT ck_fact_catsrc CHECK (category_source IN ('GIVEN','RULE','DEFAULT')),
+  -- refunds reduce spend: derived once, used everywhere
+  signed_amount    NUMBER(12,2) GENERATED ALWAYS AS (CASE WHEN txn_type = 'REFUND' THEN -amount ELSE amount END) VIRTUAL,
+  CONSTRAINT ck_fact_date_trunc CHECK (txn_date = TRUNC(txn_date))
+);
+CREATE INDEX ix_fact_txn_date ON fact_expense (txn_date);
+CREATE INDEX ix_fact_category ON fact_expense (category_id);
+
