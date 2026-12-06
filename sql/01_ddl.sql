@@ -19,3 +19,18 @@ CREATE TABLE dim_category (
   is_essential   CHAR(1)       DEFAULT 'N' NOT NULL CONSTRAINT ck_cat_essential CHECK (is_essential IN ('Y','N'))
 );
 
+CREATE TABLE dim_date (
+  date_key      NUMBER(8)    CONSTRAINT pk_dim_date PRIMARY KEY,   -- YYYYMMDD
+  full_date     DATE         NOT NULL CONSTRAINT uq_dim_date_full UNIQUE,
+  year_num      NUMBER(4)    NOT NULL,
+  quarter_num   NUMBER(1)    NOT NULL,
+  month_num     NUMBER(2)    NOT NULL,
+  month_name    VARCHAR2(3)  NOT NULL,
+  month_start   DATE         NOT NULL,
+  month_end     DATE         NOT NULL,
+  day_of_month  NUMBER(2)    NOT NULL,
+  day_name      VARCHAR2(3)  NOT NULL,
+  is_month_end  CHAR(1)      NOT NULL CONSTRAINT ck_dd_month_end CHECK (is_month_end IN ('Y','N')),
+  is_weekend    CHAR(1)      NOT NULL CONSTRAINT ck_dd_weekend CHECK (is_weekend IN ('Y','N'))
+);
+
