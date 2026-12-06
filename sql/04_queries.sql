@@ -15,3 +15,14 @@ SELECT TO_CHAR(d.month_start, 'YYYY-MM')                                   AS mo
  GROUP BY d.month_start
  ORDER BY d.month_start;
 
+-- Q2. Month-over-month change and year-to-date running total (window functions)
+SELECT month_label, net_spend,
+       net_spend - LAG(net_spend) OVER (ORDER BY month_label)                          AS mom_change,
+       ROUND((net_spend / NULLIF(LAG(net_spend) OVER (ORDER BY month_label), 0) - 1) * 100, 2) AS mom_pct,
+       SUM(net_spend) OVER (ORDER BY month_label ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS ytd_net_spend,
+       ROUND(AVG(net_spend) OVER (ORDER BY month_label ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS moving_avg_3m
+  FROM (SELECT TO_CHAR(d.month_start, 'YYYY-MM') AS month_label, SUM(f.signed_amount) AS net_spend
+          FROM fact_expense f JOIN dim_date d ON d.date_key = f.date_key
+         GROUP BY d.month_start)
+ ORDER BY month_label;
+
