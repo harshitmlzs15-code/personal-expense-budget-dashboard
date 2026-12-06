@@ -81,3 +81,8 @@ SELECT d.is_weekend, COUNT(DISTINCT d.full_date) AS days_with_spend, SUM(f.signe
   FROM fact_expense f JOIN dim_date d ON d.date_key = f.date_key
  GROUP BY d.is_weekend;
 
+-- Q10. Payment mode split
+SELECT payment_mode, COUNT(*) AS txns, SUM(signed_amount) AS net_spend,
+       ROUND(RATIO_TO_REPORT(SUM(signed_amount)) OVER () * 100, 2) AS pct
+  FROM fact_expense GROUP BY payment_mode ORDER BY net_spend DESC;
+
