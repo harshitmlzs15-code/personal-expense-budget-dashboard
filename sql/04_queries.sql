@@ -34,3 +34,14 @@ SELECT c.category_name,
  GROUP BY c.category_name
  ORDER BY net_spend DESC;
 
+-- Q4. Top 3 categories per month (RANK inside each month)
+SELECT * FROM (
+  SELECT TO_CHAR(d.month_start, 'YYYY-MM') AS month_label, c.category_name, SUM(f.signed_amount) AS net_spend,
+         RANK() OVER (PARTITION BY d.month_start ORDER BY SUM(f.signed_amount) DESC) AS rnk
+    FROM fact_expense f
+    JOIN dim_date d ON d.date_key = f.date_key
+    JOIN dim_category c ON c.category_id = f.category_id
+   GROUP BY d.month_start, c.category_name)
+ WHERE rnk <= 3
+ ORDER BY month_label, rnk;
+
