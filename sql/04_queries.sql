@@ -86,3 +86,15 @@ SELECT payment_mode, COUNT(*) AS txns, SUM(signed_amount) AS net_spend,
        ROUND(RATIO_TO_REPORT(SUM(signed_amount)) OVER () * 100, 2) AS pct
   FROM fact_expense GROUP BY payment_mode ORDER BY net_spend DESC;
 
+-- Q11. Budget vs actual for every category and month (uses the PL/SQL status function)
+SELECT TO_CHAR(b.month_start, 'YYYY-MM') AS month_label, c.category_name, b.budget_amount,
+       NVL(SUM(f.signed_amount), 0) AS actual_spend,
+       b.budget_amount - NVL(SUM(f.signed_amount), 0) AS headroom,
+       pkg_budget.budget_status(NVL(SUM(f.signed_amount), 0), b.budget_amount) AS status
+  FROM budget b
+  JOIN dim_category c ON c.category_id = b.category_id
+  LEFT JOIN fact_expense f ON f.category_id = b.category_id
+                          AND f.txn_date >= b.month_start AND f.txn_date < ADD_MONTHS(b.month_start, 1)
+ GROUP BY b.month_start, c.category_name, b.budget_amount
+ ORDER BY b.month_start, c.category_name;
+
